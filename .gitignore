@@ -1,0 +1,5 @@
+.drive_data_analyst_state/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
