@@ -1,0 +1,10 @@
+{
+  "cloud_deployment": "not performed",
+  "command": "PYTHONPATH=. python -m unittest discover -s tests -t . -v",
+  "drive_writes": "rejected by contract tests",
+  "fixtures": "synthetic only",
+  "pay_as_you_go": "not activated",
+  "returncode": 0,
+  "status": "PASS",
+  "tests_run": 78
+}

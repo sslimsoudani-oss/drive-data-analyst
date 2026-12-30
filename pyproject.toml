@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drive-data-analyst"
+version = "0.1.0"
+description = "Local-first deterministic CSV analysis with persistent sessions"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+drive-data-analyst = "drive_data_analyst.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["drive_data_analyst*"]

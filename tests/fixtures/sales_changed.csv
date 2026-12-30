@@ -1,0 +1,7 @@
+order_id,region,amount,category
+A1,east,10,books
+A2,west,20,books
+A3,east,30,games
+A4,west,,games
+A5,north,40,games
+A6,east,50,books

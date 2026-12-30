@@ -1,0 +1,11 @@
+STATUS: SOURCE_UNAVAILABLE
+
+/workspace was empty before cloning; no local MVP source or Git repository was present.
+GitHub repository sslimsoudani-oss/drive-data-analyst contained only README.md on main.
+HEAD: 29aeaba3c8f37c391e1e88ac5b2bb9952464e9c6 (Initial commit)
+Branches: main only
+Tags: none
+Pull requests: none
+Session temporary-directory search: no prior MVP source found
+
+The reported 49-test MVP was not recovered or reused.
