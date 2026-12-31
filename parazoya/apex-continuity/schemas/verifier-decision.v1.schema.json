@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Continuity Verifier Decision v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type", "request_id", "allowed", "reasons", "authority_epoch", "tick", "verifier_id", "decision_hash", "attestation"],
+  "properties": {
+    "type": {"type": "string", "enum": ["decision"]},
+    "request_id": {"type": "string"},
+    "allowed": {"type": "boolean"},
+    "reasons": {"type": "array", "items": {"type": "string"}},
+    "authority_epoch": {"type": "integer", "minimum": 0},
+    "tick": {"type": "integer", "minimum": 0},
+    "verifier_id": {"type": "string"},
+    "decision_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "attestation": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

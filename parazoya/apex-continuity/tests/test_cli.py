@@ -1,0 +1,38 @@
+import io
+import json
+import unittest
+from contextlib import redirect_stdout
+
+from apex_continuity.cli import main
+
+
+class CliTests(unittest.TestCase):
+    def invoke(self, arguments):
+        output = io.StringIO()
+        with redirect_stdout(output):
+            code = main(arguments)
+        return code, output.getvalue()
+
+    def test_version(self):
+        code, output = self.invoke(["version"])
+        self.assertEqual(code, 0)
+        self.assertEqual(output.strip(), "3.0.0")
+
+    def test_invariants(self):
+        code, output = self.invoke(["invariants"])
+        self.assertEqual(code, 0)
+        self.assertEqual(json.loads(output)["violations"], [])
+
+    def test_interoperability(self):
+        code, output = self.invoke(["interoperability"])
+        self.assertEqual(code, 0)
+        self.assertTrue(json.loads(output)["all_expected"])
+
+    def test_single_campaign(self):
+        code, output = self.invoke(["campaign", "normal_execution"])
+        self.assertEqual(code, 0)
+        self.assertEqual(json.loads(output)["status"], "VERIFIED")
+
+
+if __name__ == "__main__":
+    unittest.main()

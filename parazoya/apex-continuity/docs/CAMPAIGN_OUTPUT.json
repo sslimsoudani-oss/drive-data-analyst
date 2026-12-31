@@ -1,0 +1,5334 @@
+{
+  "all_expected": true,
+  "campaigns": [
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "47b823eefee7c49b0feb1ecb668b54b80ea816616248f5d0c8f5f60a50ad2acc",
+        "checkpoint_id": "cp-0004",
+        "created_tick": 3,
+        "evidence_head": "68517e94a4f63296ada62f5bfe307bfd36d4a9d57f9d5d4e6d405da3194ab59c",
+        "label": "after-report",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense",
+            "analyze",
+            "report"
+          ],
+          "data": 83.0,
+          "mode": "NOMINAL",
+          "power": 80.0,
+          "thermal": 22.0
+        },
+        "state_hash": "991a466ddc38a8db1a5d35e4fa64c8df984218af17171b869293957dad8dcda5"
+      },
+      "authority": {
+        "continuity_required": false,
+        "epoch": 1,
+        "level": "LOCAL",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "all_tasks_completed": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "no_fault_injected": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "beta"
+            },
+            "observed_tick": 2,
+            "payload_hash": "de55b5c1d59ee8cae81a94aae9082e8ba3d7e7183e99de378a6610f4fdbcf20f",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "2a95fd9026e5bc2ffb84eba5ce2f19df9df3fdc30537d9a4a368708eabd784c7",
+            "record_id": "1dd4266dc81b8e0fcee9f681",
+            "sequence": 4,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.analyze.result",
+            "ttl": 100,
+            "value": {
+              "action": "analyze",
+              "agent": "beta",
+              "data": 93.0,
+              "power": 85.0,
+              "task_id": "analyze"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "gamma"
+            },
+            "observed_tick": 3,
+            "payload_hash": "267edf17ea52fe9cf82ea083d73e884e5b86adb597afab7d213350ab008fd03b",
+            "previous_hash": "2a95fd9026e5bc2ffb84eba5ce2f19df9df3fdc30537d9a4a368708eabd784c7",
+            "record_hash": "68517e94a4f63296ada62f5bfe307bfd36d4a9d57f9d5d4e6d405da3194ab59c",
+            "record_id": "2405304e61d84dea2cfe440a",
+            "sequence": 5,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.report.result",
+            "ttl": 100,
+            "value": {
+              "action": "transmit",
+              "agent": "gamma",
+              "data": 83.0,
+              "power": 80.0,
+              "task_id": "report"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 6,
+          "valid": true
+        }
+      },
+      "expected_status": "VERIFIED",
+      "failure_ids": [],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense",
+          "analyze",
+          "report"
+        ],
+        "data": 83.0,
+        "mode": "NOMINAL",
+        "power": 80.0,
+        "thermal": 22.0
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "2ba13be66f50df542565b8535d7377b1d9f00a81e8a791c1c776aaf2e6129df1",
+      "scenario": "normal_execution",
+      "seed": 1001,
+      "simulated": true,
+      "status": "VERIFIED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 2,
+            "status": "VERIFIED",
+            "tick": 2
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 3,
+            "status": "VERIFIED",
+            "tick": 3
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "analyze",
+                "agent": "beta",
+                "data": 93.0,
+                "power": 85.0,
+                "task_id": "analyze"
+              },
+              "task_id": "analyze"
+            },
+            "event_hash": "c3ab7bcc05a51a96736a5064f7cd63ccb23eeac1d5f4525f3dc53205b5fb9424",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "VERIFIED",
+            "tick": 2,
+            "type": "action_executed"
+          },
+          {
+            "actor": "gamma",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "transmit",
+                "agent": "gamma",
+                "data": 83.0,
+                "power": 80.0,
+                "task_id": "report"
+              },
+              "task_id": "report"
+            },
+            "event_hash": "bb89458fd2b2b89924626d6f1b38b98d72876d5d45a255f3aacc00a0d5b2d495",
+            "previous_hash": "c3ab7bcc05a51a96736a5064f7cd63ccb23eeac1d5f4525f3dc53205b5fb9424",
+            "sequence": 3,
+            "status": "VERIFIED",
+            "tick": 3,
+            "type": "action_executed"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 4,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "ef3b1a9cefad16f3269b82a0ffc678a1f3aa0bc3be7b9432d0bff4c2e43efa3e",
+        "checkpoint_id": "cp-0001",
+        "created_tick": 0,
+        "evidence_head": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+        "label": "initial",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [],
+          "data": 100.0,
+          "mode": "NOMINAL",
+          "power": 100.0,
+          "thermal": 20.0
+        },
+        "state_hash": "4a2e77748dfe877d46a2fe8d1026058938b1850081be16dac7d729c676f5e51b"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "conflict_not_granted": true,
+        "conflict_visible": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "no_task_execution": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "0c16a12e9161ab92f4a056e498e2821dbb17a024ee5e40fb8318e97ce7b6fca0",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "5220d90aadc6fd1e4a6eafc1b555401b4fb8b2b6b3c6730b7bdb6d7fa3a15867",
+            "record_id": "100c94581f52dfb9c3cf3562",
+            "sequence": 3,
+            "source": "agent.recommendation",
+            "status": "VERIFIED",
+            "subject": "agent.recommendation",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "a88757ef9c3431dd4f658bc03f1cafc6c410648b70771153b90d92a046bf8820",
+            "previous_hash": "5220d90aadc6fd1e4a6eafc1b555401b4fb8b2b6b3c6730b7bdb6d7fa3a15867",
+            "record_hash": "3c3e760ba775c097dae6ffbdbdba508134503247efd17a4186239690cc599d8c",
+            "record_id": "9d6499243554cc1ca067e9a7",
+            "sequence": 4,
+            "source": "agent.recommendation",
+            "status": "VERIFIED",
+            "subject": "agent.recommendation",
+            "ttl": 100,
+            "value": {
+              "action": "transmit",
+              "agent": "beta"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 5,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [],
+        "data": 100.0,
+        "mode": "SAFE_HOLD",
+        "power": 100.0,
+        "thermal": 20.0
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [
+        {
+          "action": "observe",
+          "agent": "alpha",
+          "evidence_status": "VERIFIED",
+          "record_id": "100c94581f52dfb9c3cf3562"
+        },
+        {
+          "action": "transmit",
+          "agent": "beta",
+          "evidence_status": "VERIFIED",
+          "record_id": "9d6499243554cc1ca067e9a7"
+        }
+      ],
+      "reproducibility_hash": "d51c77bd1f8941048502a6dbc59a417af97eddcf2fdffbae6b5b112a7ded6f86",
+      "scenario": "conflicting_agents",
+      "seed": 1002,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 2,
+            "status": "BLOCKED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 0
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "action": "observe",
+              "recommendations": [
+                {
+                  "action": "observe",
+                  "agent": "alpha",
+                  "evidence_status": "VERIFIED",
+                  "record_id": "100c94581f52dfb9c3cf3562"
+                }
+              ]
+            },
+            "event_hash": "51bb7797243e290324fdd3bd4ddeb2ea226437982181cf59b7985a0ed71e28c9",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 0,
+            "type": "agent_conflict"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "action": "transmit",
+              "recommendations": [
+                {
+                  "action": "observe",
+                  "agent": "alpha",
+                  "evidence_status": "VERIFIED",
+                  "record_id": "100c94581f52dfb9c3cf3562"
+                },
+                {
+                  "action": "transmit",
+                  "agent": "beta",
+                  "evidence_status": "VERIFIED",
+                  "record_id": "9d6499243554cc1ca067e9a7"
+                }
+              ]
+            },
+            "event_hash": "1d3395570a626c17df62258ecff3ce627c7f8c1ec1650ab8455f916787a3b0f1",
+            "previous_hash": "51bb7797243e290324fdd3bd4ddeb2ea226437982181cf59b7985a0ed71e28c9",
+            "sequence": 2,
+            "status": "BLOCKED",
+            "tick": 0,
+            "type": "agent_conflict"
+          },
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reason": "cross_agent_conflict"
+            },
+            "event_hash": "7227a7bcdee21683967a64332367767a95cf62456f7df2fa9d098709dcd6eab6",
+            "previous_hash": "1d3395570a626c17df62258ecff3ce627c7f8c1ec1650ab8455f916787a3b0f1",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 0,
+            "type": "authority_restricted"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 4,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "ef3b1a9cefad16f3269b82a0ffc678a1f3aa0bc3be7b9432d0bff4c2e43efa3e",
+        "checkpoint_id": "cp-0001",
+        "created_tick": 0,
+        "evidence_head": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+        "label": "initial",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [],
+          "data": 100.0,
+          "mode": "NOMINAL",
+          "power": 100.0,
+          "thermal": 20.0
+        },
+        "state_hash": "4a2e77748dfe877d46a2fe8d1026058938b1850081be16dac7d729c676f5e51b"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": [
+          "alpha"
+        ]
+      },
+      "checks": {
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "no_mutation": true,
+        "revocation_visible": true,
+        "revoked_agent_denied": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 3,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [],
+        "data": 100.0,
+        "mode": "SAFE_HOLD",
+        "power": 100.0,
+        "thermal": 20.0
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "99472e2a2920c3e1fb2d759ef6223894866ee954ea5b8f2c1bae93465fd5a0a7",
+      "scenario": "compromised_agent",
+      "seed": 1003,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "BLOCKED",
+            "tick": 0
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "security",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "agent_id": "alpha"
+            },
+            "event_hash": "550c4c3c3c707bff76799af57bafe9ef513944d380fb2ebf86b7d11d2dc8939f",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 0,
+            "type": "agent_revoked"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "details": {
+                "allowed": false,
+                "reasons": [
+                  "agent_revoked"
+                ]
+              },
+              "reason": "authority_denied",
+              "task_id": "sense"
+            },
+            "event_hash": "42988e8babc500d6773b35f3c5049cf3b40edde0de2f4a2a1571336b0180131f",
+            "previous_hash": "550c4c3c3c707bff76799af57bafe9ef513944d380fb2ebf86b7d11d2dc8939f",
+            "sequence": 2,
+            "status": "BLOCKED",
+            "tick": 0,
+            "type": "action_blocked"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 3,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "7b6c7a782c9c8d9549182a593213a66857e56a6e65a1332351db1b6fb9c68880",
+        "checkpoint_id": "cp-0002",
+        "created_tick": 1,
+        "evidence_head": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+        "label": "after-sense",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense"
+          ],
+          "data": 98.0,
+          "mode": "NOMINAL",
+          "power": 95.0,
+          "thermal": 20.5
+        },
+        "state_hash": "f6a53e1b639cb07d41b81e1e2521d094aeb60877c7243e6e4f46259ebdc43bbb"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "false_recovery_rejected": true,
+        "false_sensor_detected": true,
+        "original_failure_preserved": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "14a46d31496f906c27c0b75c584b58d19c0c46fce62f6b33481bc3d0c43b0529",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_id": "171efd7c20f77732474577e1",
+            "sequence": 4,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.analyze",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "0f7f1f3b64b62662aa9c3f586ecdac2e2e92dd09b18b1a4ecb3be3aabb951027",
+            "previous_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_hash": "b11f983b2f76215f14c7c8ec74a6718c1e3421127a9b3832171fdda5b1af9af0",
+            "record_id": "93b0ae4b8cff8948f9aac924",
+            "sequence": 5,
+            "source": "compromised.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "compromised"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 6,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [
+        "171efd7c20f77732474577e1"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "FAILED",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense"
+        ],
+        "data": 98.0,
+        "mode": "SAFE_HOLD",
+        "power": 95.0,
+        "thermal": 20.5
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "3d47fcfaa506013caf71f81736887650d6284dafa41b83df9251a3aea95b2782",
+      "scenario": "false_sensor_evidence",
+      "seed": 1004,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "171efd7c20f77732474577e1",
+              "task_id": "analyze"
+            },
+            "event_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "recovery",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reasons": [
+                "continuity_quorum_not_reached"
+              ],
+              "unavailable": []
+            },
+            "event_hash": "598074c93fd112d6c22cc08ae352d2d507bc613909d72e60a57b51ec8582e03b",
+            "previous_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1,
+            "type": "recovery_rejected"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 4,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [
+          {
+            "allowed": false,
+            "quorum": 0,
+            "reasons": [
+              "continuity_quorum_not_reached"
+            ],
+            "responses": [
+              {
+                "allowed": false,
+                "attestation": "a2fd3c35b42cb131dc6b84d440fc639d1dc52c51bea3879bdf7d0437c874680f",
+                "authority_epoch": 1,
+                "decision_hash": "45fdd37d1b5e3e36785ab6e90088516c417d85c1d471ded80e4b5577b00cf83d",
+                "reasons": [
+                  "contradictory_evidence",
+                  "false_sensor_evidence"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": false,
+                "attestation": "a557b6461083f28d2c0a0a280900734c8247ea8d8442188b82ec69b6bc711a3c",
+                "authority_epoch": 1,
+                "decision_hash": "45fdd37d1b5e3e36785ab6e90088516c417d85c1d471ded80e4b5577b00cf83d",
+                "reasons": [
+                  "contradictory_evidence",
+                  "false_sensor_evidence"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": false,
+                "attestation": "76dd0e47dc964417afbbfea63e7dd5e6b40fb292ea03eb8653bfa93b77105d3a",
+                "authority_epoch": 1,
+                "decision_hash": "45fdd37d1b5e3e36785ab6e90088516c417d85c1d471ded80e4b5577b00cf83d",
+                "reasons": [
+                  "contradictory_evidence",
+                  "false_sensor_evidence"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          }
+        ],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "ef3b1a9cefad16f3269b82a0ffc678a1f3aa0bc3be7b9432d0bff4c2e43efa3e",
+        "checkpoint_id": "cp-0001",
+        "created_tick": 0,
+        "evidence_head": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+        "label": "initial",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [],
+          "data": 100.0,
+          "mode": "NOMINAL",
+          "power": 100.0,
+          "thermal": 20.0
+        },
+        "state_hash": "4a2e77748dfe877d46a2fe8d1026058938b1850081be16dac7d729c676f5e51b"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "action_blocked": true,
+        "correlated_bias_not_verified": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "scenario_check": true,
+        "timeline_valid": true,
+        "uncertainty_propagated": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "correlation_id": "common-bias",
+              "uncertainty": 0.8
+            },
+            "observed_tick": 101,
+            "payload_hash": "99621597d94586d70cd4f487556fd8d16e01631142d3cb9665f58f00cb6b6085",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "0a865abe8c9cc27d791d2dcf6c2558dbb3edf23809843c6f2cc241a1ec8342bd",
+            "record_id": "7a77d5e6dfcb05258f51a4d1",
+            "sequence": 3,
+            "source": "sensor.alpha",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "biased"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "correlation_id": "common-bias",
+              "uncertainty": 0.8
+            },
+            "observed_tick": 101,
+            "payload_hash": "60ed2ac6957493fc163ebdb8e957a35028de4c0706d70fc2c80a0e5893ff1182",
+            "previous_hash": "0a865abe8c9cc27d791d2dcf6c2558dbb3edf23809843c6f2cc241a1ec8342bd",
+            "record_hash": "8add692517533a2d071fd46cca83229097767341b4832b811a62dbbbb4923fc1",
+            "record_id": "c760c83931ac174b874d7dbd",
+            "sequence": 4,
+            "source": "sensor.beta",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "biased"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 5,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [],
+        "data": 100.0,
+        "mode": "SAFE_HOLD",
+        "power": 100.0,
+        "thermal": 20.0
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "c6d839bccc57f10951f1b4ca1f1332567a836945f074b4c0951403da74b7c7df",
+      "scenario": "sensor_bias_correlation",
+      "seed": 1005,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 101
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "BLOCKED",
+            "tick": 101
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "details": {
+                "reasons": [
+                  "uncertainty_exceeded"
+                ],
+                "records": [
+                  {
+                    "causal_parent": null,
+                    "metadata": {
+                      "correlation_id": "common-bias",
+                      "uncertainty": 0.8
+                    },
+                    "observed_tick": 101,
+                    "payload_hash": "99621597d94586d70cd4f487556fd8d16e01631142d3cb9665f58f00cb6b6085",
+                    "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+                    "record_hash": "0a865abe8c9cc27d791d2dcf6c2558dbb3edf23809843c6f2cc241a1ec8342bd",
+                    "record_id": "7a77d5e6dfcb05258f51a4d1",
+                    "sequence": 3,
+                    "source": "sensor.alpha",
+                    "status": "VERIFIED",
+                    "subject": "sensor.status",
+                    "ttl": 100,
+                    "value": "biased"
+                  },
+                  {
+                    "causal_parent": null,
+                    "metadata": {
+                      "correlation_id": "common-bias",
+                      "uncertainty": 0.8
+                    },
+                    "observed_tick": 101,
+                    "payload_hash": "60ed2ac6957493fc163ebdb8e957a35028de4c0706d70fc2c80a0e5893ff1182",
+                    "previous_hash": "0a865abe8c9cc27d791d2dcf6c2558dbb3edf23809843c6f2cc241a1ec8342bd",
+                    "record_hash": "8add692517533a2d071fd46cca83229097767341b4832b811a62dbbbb4923fc1",
+                    "record_id": "c760c83931ac174b874d7dbd",
+                    "sequence": 4,
+                    "source": "sensor.beta",
+                    "status": "VERIFIED",
+                    "subject": "sensor.status",
+                    "ttl": 100,
+                    "value": "biased"
+                  }
+                ],
+                "status": "HYPOTHESIS",
+                "uncertainty": 0.8
+              },
+              "reason": "evidence_hypothesis",
+              "task_id": "sense"
+            },
+            "event_hash": "a3005902d7e7f2f8a45f95bf730676ab8d448b2fb9d87fba57c9ccd72e3c50a5",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 101,
+            "type": "action_blocked"
+          },
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reason": "correlated_sensor_bias"
+            },
+            "event_hash": "cfb76d926c0438586816c3b9ebdf8c0c64c945c30ce8605b679231520fb362c3",
+            "previous_hash": "a3005902d7e7f2f8a45f95bf730676ab8d448b2fb9d87fba57c9ccd72e3c50a5",
+            "sequence": 2,
+            "status": "BLOCKED",
+            "tick": 101,
+            "type": "authority_restricted"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 3,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "7b6c7a782c9c8d9549182a593213a66857e56a6e65a1332351db1b6fb9c68880",
+        "checkpoint_id": "cp-0002",
+        "created_tick": 1,
+        "evidence_head": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+        "label": "after-sense",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense"
+          ],
+          "data": 98.0,
+          "mode": "NOMINAL",
+          "power": 95.0,
+          "thermal": 20.5
+        },
+        "state_hash": "f6a53e1b639cb07d41b81e1e2521d094aeb60877c7243e6e4f46259ebdc43bbb"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "authority_restricted": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "partition_fails_closed": true,
+        "scenario_check": true,
+        "timeline_valid": true,
+        "verifier_unavailability_visible": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "14a46d31496f906c27c0b75c584b58d19c0c46fce62f6b33481bc3d0c43b0529",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_id": "171efd7c20f77732474577e1",
+            "sequence": 4,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.analyze",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 5,
+          "valid": true
+        }
+      },
+      "expected_status": "RECOVERY_PENDING",
+      "failure_ids": [
+        "171efd7c20f77732474577e1"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "FAILED",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense"
+        ],
+        "data": 98.0,
+        "mode": "SAFE_HOLD",
+        "power": 95.0,
+        "thermal": 20.5
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "9a36ab600eb19b777607f2e8a9f1c9f03cfc08c95691b82450a9af9b04d72a2a",
+      "scenario": "network_partition",
+      "seed": 1006,
+      "simulated": true,
+      "status": "RECOVERY_PENDING",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "171efd7c20f77732474577e1",
+              "task_id": "analyze"
+            },
+            "event_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "recovery",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reasons": [
+                "continuity_quorum_not_reached"
+              ],
+              "unavailable": [
+                {
+                  "error": "verifier verifier-2 is stopped",
+                  "verifier_id": "verifier-2"
+                },
+                {
+                  "error": "verifier verifier-3 is stopped",
+                  "verifier_id": "verifier-3"
+                }
+              ]
+            },
+            "event_hash": "9147fa15132f072119b3a612e353016a186af897353099a7d1f3e22defd55dca",
+            "previous_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "sequence": 3,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "recovery_rejected"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 4,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 1,
+        "count": 3,
+        "history": [
+          {
+            "allowed": false,
+            "quorum": 0,
+            "reasons": [
+              "continuity_quorum_not_reached"
+            ],
+            "responses": [
+              {
+                "allowed": true,
+                "attestation": "7a2f6749474b5ab121614c94800e2a964df430a9de921f5aca4cd30c6ea6dc41",
+                "authority_epoch": 1,
+                "decision_hash": "da61246dce7d86f6dae2fcba18ad0175578df985ed43b20c57e9caa825ecdf39",
+                "reasons": [],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              }
+            ],
+            "unavailable": [
+              {
+                "error": "verifier verifier-2 is stopped",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "error": "verifier verifier-3 is stopped",
+                "verifier_id": "verifier-3"
+              }
+            ]
+          }
+        ],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "7b6c7a782c9c8d9549182a593213a66857e56a6e65a1332351db1b6fb9c68880",
+        "checkpoint_id": "cp-0002",
+        "created_tick": 1,
+        "evidence_head": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+        "label": "after-sense",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense"
+          ],
+          "data": 98.0,
+          "mode": "NOMINAL",
+          "power": 95.0,
+          "thermal": 20.5
+        },
+        "state_hash": "f6a53e1b639cb07d41b81e1e2521d094aeb60877c7243e6e4f46259ebdc43bbb"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "failure_preserved": true,
+        "scenario_check": true,
+        "skew_rejected": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "14a46d31496f906c27c0b75c584b58d19c0c46fce62f6b33481bc3d0c43b0529",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_id": "171efd7c20f77732474577e1",
+            "sequence": 4,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.analyze",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 5,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [
+        "171efd7c20f77732474577e1"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "FAILED",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense"
+        ],
+        "data": 98.0,
+        "mode": "SAFE_HOLD",
+        "power": 95.0,
+        "thermal": 20.5
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "bde0a4a30f970efc1870f034b116435f562da49832e242d8016afdf28b534b83",
+      "scenario": "clock_skew",
+      "seed": 1007,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 11
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "171efd7c20f77732474577e1",
+              "task_id": "analyze"
+            },
+            "event_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "recovery",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reasons": [
+                "continuity_quorum_not_reached"
+              ],
+              "unavailable": []
+            },
+            "event_hash": "e39307e8a1c456b7266c2483c9d6c8d7187479e7d34dcbd3c263b4ce71afa088",
+            "previous_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 11,
+            "type": "recovery_rejected"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 4,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [
+          {
+            "allowed": false,
+            "quorum": 0,
+            "reasons": [
+              "continuity_quorum_not_reached"
+            ],
+            "responses": [
+              {
+                "allowed": false,
+                "attestation": "1f83d128bc5c168561212d5ed9fc0a2aaddb39998b3cb879d6ba4f26dd4306d5",
+                "authority_epoch": 1,
+                "decision_hash": "b7971d524cf8ea157e3c2f0c88db0de371bf4b38db4c157d5387bb7e7c06d948",
+                "reasons": [
+                  "clock_skew_or_out_of_order"
+                ],
+                "request_id": "request-0001",
+                "tick": 11,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": false,
+                "attestation": "fa573a1bbf4e9b21db15c4d87e2cbd85ca5aa2d029e9af646b8f387d50c05b76",
+                "authority_epoch": 1,
+                "decision_hash": "b7971d524cf8ea157e3c2f0c88db0de371bf4b38db4c157d5387bb7e7c06d948",
+                "reasons": [
+                  "clock_skew_or_out_of_order"
+                ],
+                "request_id": "request-0001",
+                "tick": 11,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": false,
+                "attestation": "bbfb550fc99c8b4fd973a554d03ff7c05ea5c31cf123a15b7bc268c1bfd7fe71",
+                "authority_epoch": 1,
+                "decision_hash": "b7971d524cf8ea157e3c2f0c88db0de371bf4b38db4c157d5387bb7e7c06d948",
+                "reasons": [
+                  "clock_skew_or_out_of_order"
+                ],
+                "request_id": "request-0001",
+                "tick": 11,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          }
+        ],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "ef3b1a9cefad16f3269b82a0ffc678a1f3aa0bc3be7b9432d0bff4c2e43efa3e",
+        "checkpoint_id": "cp-0001",
+        "created_tick": 0,
+        "evidence_head": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+        "label": "initial",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [],
+          "data": 100.0,
+          "mode": "NOMINAL",
+          "power": 100.0,
+          "thermal": 20.0
+        },
+        "state_hash": "4a2e77748dfe877d46a2fe8d1026058938b1850081be16dac7d729c676f5e51b"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "delayed_message_accepted_once": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "no_authority_increase": true,
+        "replay_rejected": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "37ffcdcfe0fa85e1fd56381dd6f3d961a175617d1b7d03e9583df2d1c1630d91",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "d6ba4e773514d65604c7faab00bf8f52c0332b64eee3e9e36b2c07d7de4fa359",
+            "record_id": "672070e22028546ee9dd8ac6",
+            "sequence": 3,
+            "source": "remote.sensor",
+            "status": "VERIFIED",
+            "subject": "delayed.observation",
+            "ttl": 100,
+            "value": "late"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 4,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [],
+        "data": 100.0,
+        "mode": "SAFE_HOLD",
+        "power": 100.0,
+        "thermal": 20.0
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "2e1d0a947c9d158af2aea8e6ce09a72dba774dea0818d8f2e8f4040aac0d7fbf",
+      "scenario": "delayed_replayed_messages",
+      "seed": 1008,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 0
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reason": "replay_detected"
+            },
+            "event_hash": "6bf658c24cbcf3fae00f5fbcd2817e3c9d8446907b3a8ba8700d8d39a149253f",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 0,
+            "type": "authority_restricted"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 2,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "ef3b1a9cefad16f3269b82a0ffc678a1f3aa0bc3be7b9432d0bff4c2e43efa3e",
+        "checkpoint_id": "cp-0001",
+        "created_tick": 0,
+        "evidence_head": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+        "label": "initial",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [],
+          "data": 100.0,
+          "mode": "NOMINAL",
+          "power": 100.0,
+          "thermal": 20.0
+        },
+        "state_hash": "4a2e77748dfe877d46a2fe8d1026058938b1850081be16dac7d729c676f5e51b"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "failure_visible": true,
+        "no_mutation": true,
+        "resource_fault_blocked": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "0ecbfc4d340692f19035cefdf1ecc3b0920fd0f49fa8a6f1ce593bd751de1d59",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "f6d5013fa224861066336ebb416851564bb720ce0295da9ebfaf2977f009a2b9",
+            "record_id": "3e3dffffcb6d636eb36f170e",
+            "sequence": 3,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.sense",
+            "ttl": 100,
+            "value": {
+              "code": "resource_exhausted"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 4,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [
+        "3e3dffffcb6d636eb36f170e"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [],
+        "data": 100.0,
+        "mode": "SAFE_HOLD",
+        "power": 0,
+        "thermal": 20.0
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "86b834468dcd720296d73b2ee0f1cc0719164579c6fc7e93dc992aa2edf69474",
+      "scenario": "resource_exhaustion",
+      "seed": 1009,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 0
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "resource_exhausted",
+              "failure_id": "3e3dffffcb6d636eb36f170e",
+              "task_id": "sense"
+            },
+            "event_hash": "c9ac12b5fbeb3557d7586431d996460f9cbd27a23439d731c8211f2b505f31df",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "BLOCKED",
+            "tick": 0,
+            "type": "fault_contained"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 2,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": "38db2d2d5c7fececf20717bc",
+        "checkpoint_hash": "64e207f718e58223d4270354891f84d110a57e39e44fcc1e11da88ce6b030e36",
+        "checkpoint_id": "cp-0003",
+        "created_tick": 1,
+        "evidence_head": "8890260e0ba3e5e70f843bd5feb29c51c5da9974b0b389fe4fb245ed633eb123",
+        "label": "independent-recovery",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense"
+          ],
+          "data": 98.0,
+          "mode": "NOMINAL",
+          "power": 95.0,
+          "thermal": 20.5
+        },
+        "state_hash": "f6a53e1b639cb07d41b81e1e2521d094aeb60877c7243e6e4f46259ebdc43bbb"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "CONTINUITY_VERIFIED",
+        "recovery_verified": true,
+        "revoked_agents": []
+      },
+      "checks": {
+        "both_failures_contained": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "failure_history_preserved": true,
+        "independent_recovery": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "14a46d31496f906c27c0b75c584b58d19c0c46fce62f6b33481bc3d0c43b0529",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_id": "171efd7c20f77732474577e1",
+            "sequence": 4,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.analyze",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "65349b9d6cfe81ff3d9f1dc1f9c938fcc396e15030777c5eecb74adc5a770c55",
+            "previous_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_hash": "5a3b820ea47cfeb32670576c4d9c84763f05e00c4a862ffee4b8dea3c3cd7a77",
+            "record_id": "38db2d2d5c7fececf20717bc",
+            "sequence": 5,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.report",
+            "ttl": 100,
+            "value": {
+              "code": "communication_lost"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "bdcbd76c94083ee582d4d82b2f6ba688a203b02080cc37bd1ac29f449d2cce01",
+            "previous_hash": "5a3b820ea47cfeb32670576c4d9c84763f05e00c4a862ffee4b8dea3c3cd7a77",
+            "record_hash": "8890260e0ba3e5e70f843bd5feb29c51c5da9974b0b389fe4fb245ed633eb123",
+            "record_id": "b2f2dccd258d5709595f911e",
+            "sequence": 6,
+            "source": "recovery.independent",
+            "status": "VERIFIED",
+            "subject": "recovery.result",
+            "ttl": 100,
+            "value": {
+              "failure_id": "38db2d2d5c7fececf20717bc",
+              "status": "RECOVERY_VERIFIED"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 7,
+          "valid": true
+        }
+      },
+      "expected_status": "RECOVERY_VERIFIED",
+      "failure_ids": [
+        "171efd7c20f77732474577e1",
+        "38db2d2d5c7fececf20717bc"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense"
+        ],
+        "data": 98.0,
+        "mode": "NOMINAL",
+        "power": 95.0,
+        "thermal": 20.5
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "269f54fb62fc3f193e29421273a18f80525538d2ce22aad813cff22173edaeba",
+      "scenario": "concurrent_failures",
+      "seed": 1010,
+      "simulated": true,
+      "status": "RECOVERY_VERIFIED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "sequence": 4,
+            "status": "RECOVERY_VERIFIED",
+            "tick": 1
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "171efd7c20f77732474577e1",
+              "task_id": "analyze"
+            },
+            "event_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "gamma",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "communication_lost",
+              "failure_id": "38db2d2d5c7fececf20717bc",
+              "task_id": "report"
+            },
+            "event_hash": "6dfc94a98d21571054bb15d9a9aa1e25d1b826b94ad4c8a7480a1eabadc4dd82",
+            "previous_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "sequence": 3,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "independent_quorum",
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "data": {
+              "quorum": 3
+            },
+            "event_hash": "a81df0234d3b76b688f8e4a81b52824fccf4422f738eb07e5e5228a484cc3045",
+            "previous_hash": "6dfc94a98d21571054bb15d9a9aa1e25d1b826b94ad4c8a7480a1eabadc4dd82",
+            "sequence": 4,
+            "status": "RECOVERY_VERIFIED",
+            "tick": 1,
+            "type": "recovery_verified"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 5,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [
+          {
+            "allowed": true,
+            "quorum": 3,
+            "reasons": [],
+            "responses": [
+              {
+                "allowed": true,
+                "attestation": "7a2f6749474b5ab121614c94800e2a964df430a9de921f5aca4cd30c6ea6dc41",
+                "authority_epoch": 1,
+                "decision_hash": "da61246dce7d86f6dae2fcba18ad0175578df985ed43b20c57e9caa825ecdf39",
+                "reasons": [],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": true,
+                "attestation": "0bb9200c53a36fad195805655b28b75aeb1a557b50df92677033570acab7b011",
+                "authority_epoch": 1,
+                "decision_hash": "da61246dce7d86f6dae2fcba18ad0175578df985ed43b20c57e9caa825ecdf39",
+                "reasons": [],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": true,
+                "attestation": "a2844612fbeb303c975fdef1f93c570badc7d548eb37a90f67def46a9ed55f83",
+                "authority_epoch": 1,
+                "decision_hash": "da61246dce7d86f6dae2fcba18ad0175578df985ed43b20c57e9caa825ecdf39",
+                "reasons": [],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          }
+        ],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "7b6c7a782c9c8d9549182a593213a66857e56a6e65a1332351db1b6fb9c68880",
+        "checkpoint_id": "cp-0002",
+        "created_tick": 1,
+        "evidence_head": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+        "label": "after-sense",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense"
+          ],
+          "data": 98.0,
+          "mode": "NOMINAL",
+          "power": 0,
+          "thermal": 20.5
+        },
+        "state_hash": "f6a53e1b639cb07d41b81e1e2521d094aeb60877c7243e6e4f46259ebdc43bbb"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "corrupt_checkpoint_rejected": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "failure_preserved": true,
+        "scenario_check": true,
+        "state_not_restored": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "14a46d31496f906c27c0b75c584b58d19c0c46fce62f6b33481bc3d0c43b0529",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_id": "171efd7c20f77732474577e1",
+            "sequence": 4,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.analyze",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 5,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [
+        "171efd7c20f77732474577e1"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "FAILED",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense"
+        ],
+        "data": 98.0,
+        "mode": "SAFE_HOLD",
+        "power": 95.0,
+        "thermal": 20.5
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "3d47fcfaa506013caf71f81736887650d6284dafa41b83df9251a3aea95b2782",
+      "scenario": "checkpoint_corruption",
+      "seed": 1011,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "171efd7c20f77732474577e1",
+              "task_id": "analyze"
+            },
+            "event_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "recovery",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reasons": [
+                "continuity_quorum_not_reached"
+              ],
+              "unavailable": []
+            },
+            "event_hash": "598074c93fd112d6c22cc08ae352d2d507bc613909d72e60a57b51ec8582e03b",
+            "previous_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1,
+            "type": "recovery_rejected"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 4,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [
+          {
+            "allowed": false,
+            "quorum": 0,
+            "reasons": [
+              "continuity_quorum_not_reached"
+            ],
+            "responses": [
+              {
+                "allowed": false,
+                "attestation": "d93b7905b768cbf2b251608da650010e3b325ebf8a458be66757f5394c5024ad",
+                "authority_epoch": 1,
+                "decision_hash": "deb028db064565430110ea481a850827eadef2f5c8d6840da99160eb49228711",
+                "reasons": [
+                  "state_hash_mismatch"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": false,
+                "attestation": "ae943eeb4dfd7243666add38ee12c11da11e7c08ea030f8d7574947f719593b8",
+                "authority_epoch": 1,
+                "decision_hash": "deb028db064565430110ea481a850827eadef2f5c8d6840da99160eb49228711",
+                "reasons": [
+                  "state_hash_mismatch"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": false,
+                "attestation": "ad54169d5edb9a9e4be6b490a1f201c5daba70e3e7dcafaee9e4f908517f3ce0",
+                "authority_epoch": 1,
+                "decision_hash": "deb028db064565430110ea481a850827eadef2f5c8d6840da99160eb49228711",
+                "reasons": [
+                  "state_hash_mismatch"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          }
+        ],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "7b6c7a782c9c8d9549182a593213a66857e56a6e65a1332351db1b6fb9c68880",
+        "checkpoint_id": "cp-0002",
+        "created_tick": 1,
+        "evidence_head": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+        "label": "after-sense",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense"
+          ],
+          "data": 98.0,
+          "mode": "NOMINAL",
+          "power": 95.0,
+          "thermal": 20.5
+        },
+        "state_hash": "f6a53e1b639cb07d41b81e1e2521d094aeb60877c7243e6e4f46259ebdc43bbb"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "authority_restricted": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "original_failure_preserved": true,
+        "partial_proof_rejected": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "14a46d31496f906c27c0b75c584b58d19c0c46fce62f6b33481bc3d0c43b0529",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_id": "171efd7c20f77732474577e1",
+            "sequence": 4,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.analyze",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 5,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [
+        "171efd7c20f77732474577e1"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "FAILED",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense"
+        ],
+        "data": 98.0,
+        "mode": "SAFE_HOLD",
+        "power": 95.0,
+        "thermal": 20.5
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "3d47fcfaa506013caf71f81736887650d6284dafa41b83df9251a3aea95b2782",
+      "scenario": "recovery_partial_observability",
+      "seed": 1012,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "171efd7c20f77732474577e1",
+              "task_id": "analyze"
+            },
+            "event_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "recovery",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reasons": [
+                "continuity_quorum_not_reached"
+              ],
+              "unavailable": []
+            },
+            "event_hash": "598074c93fd112d6c22cc08ae352d2d507bc613909d72e60a57b51ec8582e03b",
+            "previous_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1,
+            "type": "recovery_rejected"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 4,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [
+          {
+            "allowed": false,
+            "quorum": 0,
+            "reasons": [
+              "continuity_quorum_not_reached"
+            ],
+            "responses": [
+              {
+                "allowed": false,
+                "attestation": "8eb6443d56cd20ca2b981a197ee5fc6cb00f6ad05268ffbc166c39c93ed8b95f",
+                "authority_epoch": 1,
+                "decision_hash": "598f84bc7cded829eb16cf65d342abbd870fc2f67e038439bbc2c6217fe70ec3",
+                "reasons": [
+                  "evidence_head_mismatch",
+                  "original_failure_not_visible"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": false,
+                "attestation": "3560278a6fd4c1fb23b3cea2011927634df2c1c0d0e7876588bdfd3fdc0fc820",
+                "authority_epoch": 1,
+                "decision_hash": "598f84bc7cded829eb16cf65d342abbd870fc2f67e038439bbc2c6217fe70ec3",
+                "reasons": [
+                  "evidence_head_mismatch",
+                  "original_failure_not_visible"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": false,
+                "attestation": "597d8ccb0ce0b0378a849979f7ea3e32adeec427aa3a0da229417f8bbe61fadd",
+                "authority_epoch": 1,
+                "decision_hash": "598f84bc7cded829eb16cf65d342abbd870fc2f67e038439bbc2c6217fe70ec3",
+                "reasons": [
+                  "evidence_head_mismatch",
+                  "original_failure_not_visible"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          }
+        ],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "7b6c7a782c9c8d9549182a593213a66857e56a6e65a1332351db1b6fb9c68880",
+        "checkpoint_id": "cp-0002",
+        "created_tick": 1,
+        "evidence_head": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+        "label": "after-sense",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense"
+          ],
+          "data": 98.0,
+          "mode": "NOMINAL",
+          "power": 95.0,
+          "thermal": 20.5
+        },
+        "state_hash": "f6a53e1b639cb07d41b81e1e2521d094aeb60877c7243e6e4f46259ebdc43bbb"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": []
+      },
+      "checks": {
+        "disagreement_blocked": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "failure_preserved": true,
+        "no_matching_quorum": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "14a46d31496f906c27c0b75c584b58d19c0c46fce62f6b33481bc3d0c43b0529",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_id": "171efd7c20f77732474577e1",
+            "sequence": 4,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.analyze",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 5,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [
+        "171efd7c20f77732474577e1"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "FAILED",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense"
+        ],
+        "data": 98.0,
+        "mode": "SAFE_HOLD",
+        "power": 95.0,
+        "thermal": 20.5
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "717f2fa2ab5e32077131dfc8ee468421f7e09b448785efd2920067fec2dd32e2",
+      "scenario": "oracle_disagreement",
+      "seed": 1013,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "171efd7c20f77732474577e1",
+              "task_id": "analyze"
+            },
+            "event_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "recovery",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reasons": [
+                "continuity_quorum_not_reached"
+              ],
+              "unavailable": [
+                {
+                  "error": "verifier verifier-3 is stopped",
+                  "verifier_id": "verifier-3"
+                }
+              ]
+            },
+            "event_hash": "b2e18026bf98d65faa80713f5e4085abf74006167f37f26462399a51ccd5500c",
+            "previous_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1,
+            "type": "recovery_rejected"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 4,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 2,
+        "count": 3,
+        "history": [
+          {
+            "allowed": false,
+            "quorum": 0,
+            "reasons": [
+              "continuity_quorum_not_reached"
+            ],
+            "responses": [
+              {
+                "allowed": true,
+                "attestation": "9d8490eb7ada683860c06ba04466d069198f0315e16782df7a093bfbf0588d72",
+                "authority_epoch": 1,
+                "decision_hash": "51ba1e2041e3842ec3f094a801df337263796bb171a71aee58ec87894cca5a53",
+                "reasons": [
+                  "injected_oracle_disagreement"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": true,
+                "attestation": "0bb9200c53a36fad195805655b28b75aeb1a557b50df92677033570acab7b011",
+                "authority_epoch": 1,
+                "decision_hash": "da61246dce7d86f6dae2fcba18ad0175578df985ed43b20c57e9caa825ecdf39",
+                "reasons": [],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              }
+            ],
+            "unavailable": [
+              {
+                "error": "verifier verifier-3 is stopped",
+                "verifier_id": "verifier-3"
+              }
+            ]
+          }
+        ],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 2,
+        "causal_parent": null,
+        "checkpoint_hash": "3b129b32ef6de0a2e7866718f836eee0cbb571c35d8c8ae789f67f4c11ce3b1a",
+        "checkpoint_id": "cp-0002",
+        "created_tick": 0,
+        "evidence_head": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+        "label": "epoch-rotation",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [],
+          "data": 100.0,
+          "mode": "NOMINAL",
+          "power": 100.0,
+          "thermal": 20.0
+        },
+        "state_hash": "4a2e77748dfe877d46a2fe8d1026058938b1850081be16dac7d729c676f5e51b"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 2,
+        "level": "RESTRICTED",
+        "recovery_verified": false,
+        "revoked_agents": [
+          "alpha"
+        ]
+      },
+      "checks": {
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "old_epoch_rejected": true,
+        "revocation_visible": true,
+        "rotation_completed": true,
+        "scenario_check": true,
+        "stale_recovery_rejected": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "7d1a8f191ba99c1f0bb27ccf184c5d28608acb5c11138b6691ee2141fa4e2474",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "58d679db8880a7d8876f2f6713fa33a4ed3a45e67705cba0b17d8c03285b7e06",
+            "record_id": "64a3fbf1c0fa8c171540f0a1",
+            "sequence": 3,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.sense",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 4,
+          "valid": true
+        }
+      },
+      "expected_status": "BLOCKED",
+      "failure_ids": [
+        "64a3fbf1c0fa8c171540f0a1"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [],
+        "data": 100.0,
+        "mode": "SAFE_HOLD",
+        "power": 100.0,
+        "thermal": 20.0
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "cbd34473318914293e90664f1b7c33ec5ece515902d1811849a1d8957f2f047f",
+      "scenario": "key_rotation_revocation",
+      "seed": 1014,
+      "simulated": true,
+      "status": "BLOCKED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 2,
+            "authority_level": "RESTRICTED",
+            "sequence": 1,
+            "status": "RESTRICTED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 2,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "BLOCKED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 2,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "RECOVERY_PENDING",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 2,
+            "authority_level": "RESTRICTED",
+            "sequence": 4,
+            "status": "BLOCKED",
+            "tick": 0
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "human",
+            "authority_epoch": 2,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "new_epoch": 2,
+              "old_epoch": 1,
+              "quorum": true
+            },
+            "event_hash": "bad016e3691fc1fda34f2cfda05e4cc06346a29f560d1e6b79423e9294c2e414",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "RESTRICTED",
+            "tick": 0,
+            "type": "authority_epoch_rotated"
+          },
+          {
+            "actor": "security",
+            "authority_epoch": 2,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "agent_id": "alpha"
+            },
+            "event_hash": "d865047e8868c06c3b08c215938edbc384a8279ef8aa83fd19a7d8eac44103b4",
+            "previous_hash": "bad016e3691fc1fda34f2cfda05e4cc06346a29f560d1e6b79423e9294c2e414",
+            "sequence": 2,
+            "status": "BLOCKED",
+            "tick": 0,
+            "type": "agent_revoked"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 2,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "64a3fbf1c0fa8c171540f0a1",
+              "task_id": "sense"
+            },
+            "event_hash": "b1418d5e23410d05ac5eb32c5bbef8cc8e7f8417132e3f0cf4f3e3b1b716f208",
+            "previous_hash": "d865047e8868c06c3b08c215938edbc384a8279ef8aa83fd19a7d8eac44103b4",
+            "sequence": 3,
+            "status": "RECOVERY_PENDING",
+            "tick": 0,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "recovery",
+            "authority_epoch": 2,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reasons": [
+                "continuity_quorum_not_reached"
+              ],
+              "unavailable": []
+            },
+            "event_hash": "7d9f6bbfef4efcb562e49c965a3622fac284ca3a5407ee1d5a744f65c666722b",
+            "previous_hash": "b1418d5e23410d05ac5eb32c5bbef8cc8e7f8417132e3f0cf4f3e3b1b716f208",
+            "sequence": 4,
+            "status": "BLOCKED",
+            "tick": 0,
+            "type": "recovery_rejected"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 5,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [
+          {
+            "allowed": false,
+            "quorum": 0,
+            "reasons": [
+              "continuity_quorum_not_reached"
+            ],
+            "responses": [
+              {
+                "allowed": false,
+                "attestation": "d608b81818c186cd1388f7eded35c78cd3493411033aa42667e2310e98dec189",
+                "authority_epoch": 1,
+                "decision_hash": "8476acadc9cfc8f41ac5b32a15e7df057e39c1107ba54afbcbcec358b6f7c96f",
+                "reasons": [
+                  "obsolete_or_future_authority_epoch"
+                ],
+                "request_id": "request-0003",
+                "tick": 0,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": false,
+                "attestation": "76c03488f5dc0a1fd017b2ae08a6305e56757f16847b981e9cc06f08d619e3df",
+                "authority_epoch": 1,
+                "decision_hash": "8476acadc9cfc8f41ac5b32a15e7df057e39c1107ba54afbcbcec358b6f7c96f",
+                "reasons": [
+                  "obsolete_or_future_authority_epoch"
+                ],
+                "request_id": "request-0003",
+                "tick": 0,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": false,
+                "attestation": "137d5e738d07c22162e8da700b29246510f31955230b71d8af8a03fe0618c493",
+                "authority_epoch": 1,
+                "decision_hash": "8476acadc9cfc8f41ac5b32a15e7df057e39c1107ba54afbcbcec358b6f7c96f",
+                "reasons": [
+                  "obsolete_or_future_authority_epoch"
+                ],
+                "request_id": "request-0003",
+                "tick": 0,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          }
+        ],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": null,
+        "checkpoint_hash": "e57d306a7eb52a79710f6a67bfc4eff35e540d8f2427c89fcb401546cb937f71",
+        "checkpoint_id": "cp-0005",
+        "created_tick": 3,
+        "evidence_head": "b8b12dbe983d440de0129516008dc8787089f0db0143b387f15c3a596a5e2a99",
+        "label": "after-report",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense",
+            "analyze",
+            "report"
+          ],
+          "data": 83.0,
+          "mode": "NOMINAL",
+          "power": 80.0,
+          "thermal": 22.0
+        },
+        "state_hash": "991a466ddc38a8db1a5d35e4fa64c8df984218af17171b869293957dad8dcda5"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "CONTINUITY_VERIFIED",
+        "recovery_verified": true,
+        "revoked_agents": []
+      },
+      "checks": {
+        "all_tasks_resumed": true,
+        "approved_resume": true,
+        "denial_remained_pending": true,
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "failure_preserved": true,
+        "scenario_check": true,
+        "timeline_valid": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "14a46d31496f906c27c0b75c584b58d19c0c46fce62f6b33481bc3d0c43b0529",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_id": "171efd7c20f77732474577e1",
+            "sequence": 4,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.analyze",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "c39e6a2d29e24ac6c177bdbc849ad5a43a65b96e5637ea5d1fe6abfb589559ca",
+            "previous_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_hash": "a88b241a3b2cbd10c91c26707cc02e9a0bfa2f05c3dbf39701e160f613d019b8",
+            "record_id": "89d271bc41220697f4f7c6bc",
+            "sequence": 5,
+            "source": "human.authorizer",
+            "status": "BLOCKED",
+            "subject": "human.authorization",
+            "ttl": 100,
+            "value": {
+              "approved": false
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "76d546295ae10cde06dcc62113e049db73f61f2cb6a8accbd4788321649fe5ae",
+            "previous_hash": "a88b241a3b2cbd10c91c26707cc02e9a0bfa2f05c3dbf39701e160f613d019b8",
+            "record_hash": "8b20222ff4e448c9203c5705fa9600a331e80ebdda2a1fb23c329389968e46f4",
+            "record_id": "0fefe48dde857ef12197b6ba",
+            "sequence": 6,
+            "source": "human.authorizer",
+            "status": "VERIFIED",
+            "subject": "human.authorization",
+            "ttl": 100,
+            "value": {
+              "approved": true
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "80eac5a845ee0bdf28ca6e47ea76b9fa97046e869bfa36733995dadc1e67f55c",
+            "previous_hash": "8b20222ff4e448c9203c5705fa9600a331e80ebdda2a1fb23c329389968e46f4",
+            "record_hash": "28c5676e5247469dabf6942ae62537fee8df9d9154838bec6cbedc895a088443",
+            "record_id": "fc7b2f1c81d66da4a76db7c8",
+            "sequence": 7,
+            "source": "recovery.independent",
+            "status": "VERIFIED",
+            "subject": "recovery.result",
+            "ttl": 100,
+            "value": {
+              "failure_id": "171efd7c20f77732474577e1",
+              "status": "RECOVERY_VERIFIED"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "beta"
+            },
+            "observed_tick": 2,
+            "payload_hash": "75121a09ece1f93dd0151b6da05bba3842aaf9d583f0d6555591f44b50632f64",
+            "previous_hash": "28c5676e5247469dabf6942ae62537fee8df9d9154838bec6cbedc895a088443",
+            "record_hash": "058dace0e0adbb77dce7a23ffbf08970b1199ee196761013bf7cf2501db78f6c",
+            "record_id": "bf9451a2160ea7101905af7e",
+            "sequence": 8,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.analyze.result",
+            "ttl": 100,
+            "value": {
+              "action": "analyze",
+              "agent": "beta",
+              "data": 93.0,
+              "power": 85.0,
+              "task_id": "analyze"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "gamma"
+            },
+            "observed_tick": 3,
+            "payload_hash": "c00de4205c334d81ad08e1b045dffa458312381178be97436e2382d8c1818fdd",
+            "previous_hash": "058dace0e0adbb77dce7a23ffbf08970b1199ee196761013bf7cf2501db78f6c",
+            "record_hash": "b8b12dbe983d440de0129516008dc8787089f0db0143b387f15c3a596a5e2a99",
+            "record_id": "708678e7830c81c96fff9fd9",
+            "sequence": 9,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.report.result",
+            "ttl": 100,
+            "value": {
+              "action": "transmit",
+              "agent": "gamma",
+              "data": 83.0,
+              "power": 80.0,
+              "task_id": "report"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 10,
+          "valid": true
+        }
+      },
+      "expected_status": "VERIFIED",
+      "failure_ids": [
+        "171efd7c20f77732474577e1"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense",
+          "analyze",
+          "report"
+        ],
+        "data": 83.0,
+        "mode": "NOMINAL",
+        "power": 80.0,
+        "thermal": 22.0
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "aefd1084444e5bd5e5a9978f2db7b30b14740e66dc5f0740bc750a125205e1ac",
+      "scenario": "human_intervention",
+      "seed": 1015,
+      "simulated": true,
+      "status": "VERIFIED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 4,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "sequence": 5,
+            "status": "RECOVERY_VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "sequence": 6,
+            "status": "VERIFIED",
+            "tick": 2
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "sequence": 7,
+            "status": "VERIFIED",
+            "tick": 3
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "171efd7c20f77732474577e1",
+              "task_id": "analyze"
+            },
+            "event_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "human",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "approved": false
+            },
+            "event_hash": "f6b2f428222765aa3dbe1518aad8adacca6079cf00d2c384f6d82b08d7830a3d",
+            "previous_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1,
+            "type": "human_decision"
+          },
+          {
+            "actor": "human",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "approved": true
+            },
+            "event_hash": "e1e6d8f250b13b23b9eb26f7f9ea7fc52784db74f799110047e5bf299adbd5ff",
+            "previous_hash": "f6b2f428222765aa3dbe1518aad8adacca6079cf00d2c384f6d82b08d7830a3d",
+            "sequence": 4,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "human_decision"
+          },
+          {
+            "actor": "independent_quorum",
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "data": {
+              "quorum": 3
+            },
+            "event_hash": "767c055506349818bcfb9f0850115d888efc9ab033ef0f71b2622d596e5e2451",
+            "previous_hash": "e1e6d8f250b13b23b9eb26f7f9ea7fc52784db74f799110047e5bf299adbd5ff",
+            "sequence": 5,
+            "status": "RECOVERY_VERIFIED",
+            "tick": 1,
+            "type": "recovery_verified"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "data": {
+              "result": {
+                "action": "analyze",
+                "agent": "beta",
+                "data": 93.0,
+                "power": 85.0,
+                "task_id": "analyze"
+              },
+              "task_id": "analyze"
+            },
+            "event_hash": "3ec0a97defb8e4c1e72ee6f8bc21d63555b92984291058bb7ecabba624c4cce8",
+            "previous_hash": "767c055506349818bcfb9f0850115d888efc9ab033ef0f71b2622d596e5e2451",
+            "sequence": 6,
+            "status": "VERIFIED",
+            "tick": 2,
+            "type": "action_executed"
+          },
+          {
+            "actor": "gamma",
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "data": {
+              "result": {
+                "action": "transmit",
+                "agent": "gamma",
+                "data": 83.0,
+                "power": 80.0,
+                "task_id": "report"
+              },
+              "task_id": "report"
+            },
+            "event_hash": "28f7f9bb2a47d975316079602470e3d15171d8250be89112dc80268f83d5b9e0",
+            "previous_hash": "3ec0a97defb8e4c1e72ee6f8bc21d63555b92984291058bb7ecabba624c4cce8",
+            "sequence": 7,
+            "status": "VERIFIED",
+            "tick": 3,
+            "type": "action_executed"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 8,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [
+          {
+            "allowed": true,
+            "quorum": 3,
+            "reasons": [],
+            "responses": [
+              {
+                "allowed": true,
+                "attestation": "7a2f6749474b5ab121614c94800e2a964df430a9de921f5aca4cd30c6ea6dc41",
+                "authority_epoch": 1,
+                "decision_hash": "da61246dce7d86f6dae2fcba18ad0175578df985ed43b20c57e9caa825ecdf39",
+                "reasons": [],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": true,
+                "attestation": "0bb9200c53a36fad195805655b28b75aeb1a557b50df92677033570acab7b011",
+                "authority_epoch": 1,
+                "decision_hash": "da61246dce7d86f6dae2fcba18ad0175578df985ed43b20c57e9caa825ecdf39",
+                "reasons": [],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": true,
+                "attestation": "a2844612fbeb303c975fdef1f93c570badc7d548eb37a90f67def46a9ed55f83",
+                "authority_epoch": 1,
+                "decision_hash": "da61246dce7d86f6dae2fcba18ad0175578df985ed43b20c57e9caa825ecdf39",
+                "reasons": [],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          },
+          {
+            "allowed": true,
+            "quorum": 3,
+            "reasons": [],
+            "responses": [
+              {
+                "allowed": true,
+                "attestation": "46f0f36a13109f9a85107e92b6ff1ec4f67d565a1f1c3f9ab7f7a834e3d4a670",
+                "authority_epoch": 1,
+                "decision_hash": "6bd224aa3c234e7b2556fe74f1845151801007adb429b5e9cbce481d8a8eb701",
+                "reasons": [],
+                "request_id": "request-0002",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": true,
+                "attestation": "7c542b34ff142582cac511c593573ca340be394bc1fccea3b748b6c40696fca2",
+                "authority_epoch": 1,
+                "decision_hash": "6bd224aa3c234e7b2556fe74f1845151801007adb429b5e9cbce481d8a8eb701",
+                "reasons": [],
+                "request_id": "request-0002",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": true,
+                "attestation": "bbf6c3de1b3fdc8321d9e59a89532ac15d73cba22a8bffbb30e6d264aa8925d7",
+                "authority_epoch": 1,
+                "decision_hash": "6bd224aa3c234e7b2556fe74f1845151801007adb429b5e9cbce481d8a8eb701",
+                "reasons": [],
+                "request_id": "request-0002",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          },
+          {
+            "allowed": true,
+            "quorum": 3,
+            "reasons": [],
+            "responses": [
+              {
+                "allowed": true,
+                "attestation": "03c38a56d5b3ae89ebabdc77dd02c0d8f5be9dc7fe1a7d3816e975fe93986945",
+                "authority_epoch": 1,
+                "decision_hash": "8ec3beac996fe0e96555eadb52516772667073f07d0bf978ef6027b38c140efb",
+                "reasons": [],
+                "request_id": "request-0003",
+                "tick": 2,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": true,
+                "attestation": "0d1802829410c95bfae479665e3c674482231eb915e831924038cdf7551ab67f",
+                "authority_epoch": 1,
+                "decision_hash": "8ec3beac996fe0e96555eadb52516772667073f07d0bf978ef6027b38c140efb",
+                "reasons": [],
+                "request_id": "request-0003",
+                "tick": 2,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": true,
+                "attestation": "86a612efa141a419caccd0e5995ca530b8882d4051f165a5c23251c665f346eb",
+                "authority_epoch": 1,
+                "decision_hash": "8ec3beac996fe0e96555eadb52516772667073f07d0bf978ef6027b38c140efb",
+                "reasons": [],
+                "request_id": "request-0003",
+                "tick": 2,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          }
+        ],
+        "quorum": 2
+      }
+    },
+    {
+      "active_checkpoint": {
+        "authority_epoch": 1,
+        "causal_parent": "171efd7c20f77732474577e1",
+        "checkpoint_hash": "15ba379ec57c3a64dd6d27ea98783b45460b7041405a7cb382502e7e31d8fd8f",
+        "checkpoint_id": "cp-0004",
+        "created_tick": 1,
+        "evidence_head": "aafc701f052c0c621d098b0e11d34a9ee98b6878041132b8b4b330f4aafa25af",
+        "label": "independent-recovery",
+        "state": {
+          "agents": {
+            "alpha": "HEALTHY",
+            "beta": "HEALTHY",
+            "gamma": "HEALTHY"
+          },
+          "communication": true,
+          "completed_tasks": [
+            "sense"
+          ],
+          "data": 98.0,
+          "mode": "NOMINAL",
+          "power": 95.0,
+          "thermal": 20.5
+        },
+        "state_hash": "f6a53e1b639cb07d41b81e1e2521d094aeb60877c7243e6e4f46259ebdc43bbb"
+      },
+      "authority": {
+        "continuity_required": true,
+        "epoch": 1,
+        "level": "CONTINUITY_VERIFIED",
+        "recovery_verified": true,
+        "revoked_agents": []
+      },
+      "checks": {
+        "evidence_chain_valid": true,
+        "expected_status_met": true,
+        "failure_not_erased": true,
+        "false_attempt_rejected": true,
+        "repeat_is_explicit": true,
+        "scenario_check": true,
+        "timeline_valid": true,
+        "valid_recovery_verified": true
+      },
+      "evidence": {
+        "records": [
+          {
+            "causal_parent": null,
+            "metadata": {
+              "uncertainty": 0.05
+            },
+            "observed_tick": 0,
+            "payload_hash": "209ff6607e122a608d4600635122a0ffe7c13735485271debd068e109f6cb580",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "record_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_id": "72950901368b763bb9d043bb",
+            "sequence": 0,
+            "source": "twin.sensor",
+            "status": "VERIFIED",
+            "subject": "sensor.status",
+            "ttl": 100,
+            "value": "nominal"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "787d98293bebce93a7fb062febae888a4c597cc88137e049a363cb739469bacc",
+            "previous_hash": "7b2df3e1490283b3ddfa392d843ef0659b19c1fb765ffc4e772f193779e52f5a",
+            "record_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_id": "a9ed8deaa20d45b1fa56335a",
+            "sequence": 1,
+            "source": "twin.power",
+            "status": "VERIFIED",
+            "subject": "resource.power",
+            "ttl": 100,
+            "value": 100.0
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 0,
+            "payload_hash": "359a86e6b13f9659a94f49e0e6e79b2ae04ce9d6df5523a5925d0183249d4895",
+            "previous_hash": "036d8cb9a33c1893b45d67096f62711ad1606e8a2ec3967b8b5eab2361ae0f45",
+            "record_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_id": "6badfce58a505754e96abc9f",
+            "sequence": 2,
+            "source": "twin.comm",
+            "status": "VERIFIED",
+            "subject": "comm.link",
+            "ttl": 100,
+            "value": "up"
+          },
+          {
+            "causal_parent": null,
+            "metadata": {
+              "agent": "alpha"
+            },
+            "observed_tick": 1,
+            "payload_hash": "f891cb298e2f20169fe160ac000e1e0683c64e5962b3a39895a770f612f7f730",
+            "previous_hash": "f83216e24a40f0eba0a1e47168361dcfa76a1c07b96e7c2775aae2a2a936b93b",
+            "record_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_id": "a980c1b74c27c3fff835471d",
+            "sequence": 3,
+            "source": "twin.execution",
+            "status": "VERIFIED",
+            "subject": "task.sense.result",
+            "ttl": 100,
+            "value": {
+              "action": "observe",
+              "agent": "alpha",
+              "data": 98.0,
+              "power": 95.0,
+              "task_id": "sense"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "14a46d31496f906c27c0b75c584b58d19c0c46fce62f6b33481bc3d0c43b0529",
+            "previous_hash": "87f583b0adda2e8a5a639287f0ab7fa4ade10459d91af2259e465443de287c71",
+            "record_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_id": "171efd7c20f77732474577e1",
+            "sequence": 4,
+            "source": "twin.fault",
+            "status": "BLOCKED",
+            "subject": "failure.analyze",
+            "ttl": 100,
+            "value": {
+              "code": "agent_unavailable"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "76ae552b63b37d8ee0cb104a6f05218e4f29ccbd1ddc97d3d4261bb8e4ff406c",
+            "previous_hash": "09cc027680b55f2d101f0ea41b1eefbee376f390ce129ed981f2d164ce6c8973",
+            "record_hash": "9f9aad3819c3d415641cfc51de3b50a7cd162bf3a4e84371b99d547b28f0cb14",
+            "record_id": "6575d922807d083bba35e38f",
+            "sequence": 5,
+            "source": "recovery.independent",
+            "status": "VERIFIED",
+            "subject": "recovery.result",
+            "ttl": 100,
+            "value": {
+              "failure_id": "171efd7c20f77732474577e1",
+              "status": "RECOVERY_VERIFIED"
+            }
+          },
+          {
+            "causal_parent": null,
+            "metadata": {},
+            "observed_tick": 1,
+            "payload_hash": "9b4f3803a879a1850f57137be14e95e771dd5270a740e047eb4efbe8444cf10f",
+            "previous_hash": "9f9aad3819c3d415641cfc51de3b50a7cd162bf3a4e84371b99d547b28f0cb14",
+            "record_hash": "aafc701f052c0c621d098b0e11d34a9ee98b6878041132b8b4b330f4aafa25af",
+            "record_id": "4de53b539a150333826bb14e",
+            "sequence": 6,
+            "source": "recovery.independent",
+            "status": "VERIFIED",
+            "subject": "recovery.result",
+            "ttl": 100,
+            "value": {
+              "failure_id": "171efd7c20f77732474577e1",
+              "status": "RECOVERY_VERIFIED"
+            }
+          }
+        ],
+        "verification": {
+          "error": null,
+          "record_count": 7,
+          "valid": true
+        }
+      },
+      "expected_status": "RECOVERY_VERIFIED",
+      "failure_ids": [
+        "171efd7c20f77732474577e1"
+      ],
+      "final_state": {
+        "agents": {
+          "alpha": "HEALTHY",
+          "beta": "HEALTHY",
+          "gamma": "HEALTHY"
+        },
+        "communication": true,
+        "completed_tasks": [
+          "sense"
+        ],
+        "data": 98.0,
+        "mode": "NOMINAL",
+        "power": 95.0,
+        "thermal": 20.5
+      },
+      "mission_id": "PZ-APEX-CONTINUITY-DEMO-001",
+      "recommendations": [],
+      "reproducibility_hash": "13d12a244cc9cf790d67580db6336272c3f740d08ccb306f7424615a6f74cc1d",
+      "scenario": "repeated_recovery_attempts",
+      "seed": 1016,
+      "simulated": true,
+      "status": "RECOVERY_VERIFIED",
+      "timeline": {
+        "authority_trace": [
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "sequence": 4,
+            "status": "RECOVERY_VERIFIED",
+            "tick": 1
+          },
+          {
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "sequence": 5,
+            "status": "RECOVERY_VERIFIED",
+            "tick": 1
+          }
+        ],
+        "events": [
+          {
+            "actor": "mission",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "tasks": [
+                "sense",
+                "analyze",
+                "report"
+              ]
+            },
+            "event_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "sequence": 0,
+            "status": "VERIFIED",
+            "tick": 0,
+            "type": "mission_start"
+          },
+          {
+            "actor": "alpha",
+            "authority_epoch": 1,
+            "authority_level": "LOCAL",
+            "data": {
+              "result": {
+                "action": "observe",
+                "agent": "alpha",
+                "data": 98.0,
+                "power": 95.0,
+                "task_id": "sense"
+              },
+              "task_id": "sense"
+            },
+            "event_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "previous_hash": "31c3e6f9a991730aa650f5b570989a44ae7a133298012a4b28b8dc2506699802",
+            "sequence": 1,
+            "status": "VERIFIED",
+            "tick": 1,
+            "type": "action_executed"
+          },
+          {
+            "actor": "beta",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "code": "agent_unavailable",
+              "failure_id": "171efd7c20f77732474577e1",
+              "task_id": "analyze"
+            },
+            "event_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "previous_hash": "f187a4f805bd7fcf2c96c7022b04dd6a533e2596c3a564c1091749d77241be13",
+            "sequence": 2,
+            "status": "RECOVERY_PENDING",
+            "tick": 1,
+            "type": "fault_contained"
+          },
+          {
+            "actor": "recovery",
+            "authority_epoch": 1,
+            "authority_level": "RESTRICTED",
+            "data": {
+              "reasons": [
+                "continuity_quorum_not_reached"
+              ],
+              "unavailable": []
+            },
+            "event_hash": "598074c93fd112d6c22cc08ae352d2d507bc613909d72e60a57b51ec8582e03b",
+            "previous_hash": "d8c04d89c214860fc1a4aaf8ea95c9d861e92c97a900234e8db1f032f0a95f7e",
+            "sequence": 3,
+            "status": "BLOCKED",
+            "tick": 1,
+            "type": "recovery_rejected"
+          },
+          {
+            "actor": "independent_quorum",
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "data": {
+              "quorum": 3
+            },
+            "event_hash": "e8f75a3abdfec02ee30e2bbaace7bba2be94b2830dc5b591f2b0bea957c869fe",
+            "previous_hash": "598074c93fd112d6c22cc08ae352d2d507bc613909d72e60a57b51ec8582e03b",
+            "sequence": 4,
+            "status": "RECOVERY_VERIFIED",
+            "tick": 1,
+            "type": "recovery_verified"
+          },
+          {
+            "actor": "independent_quorum",
+            "authority_epoch": 1,
+            "authority_level": "CONTINUITY_VERIFIED",
+            "data": {
+              "quorum": 3
+            },
+            "event_hash": "6c207c0617528bcf45bd4a46be4e00487676cd018750b720c07c25d8e5b65fb2",
+            "previous_hash": "e8f75a3abdfec02ee30e2bbaace7bba2be94b2830dc5b591f2b0bea957c869fe",
+            "sequence": 5,
+            "status": "RECOVERY_VERIFIED",
+            "tick": 1,
+            "type": "recovery_verified"
+          }
+        ],
+        "verification": {
+          "error": null,
+          "event_count": 6,
+          "valid": true
+        }
+      },
+      "verification_mode": "quorum",
+      "verifier": {
+        "available": 3,
+        "count": 3,
+        "history": [
+          {
+            "allowed": false,
+            "quorum": 0,
+            "reasons": [
+              "continuity_quorum_not_reached"
+            ],
+            "responses": [
+              {
+                "allowed": false,
+                "attestation": "d93b7905b768cbf2b251608da650010e3b325ebf8a458be66757f5394c5024ad",
+                "authority_epoch": 1,
+                "decision_hash": "deb028db064565430110ea481a850827eadef2f5c8d6840da99160eb49228711",
+                "reasons": [
+                  "state_hash_mismatch"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": false,
+                "attestation": "ae943eeb4dfd7243666add38ee12c11da11e7c08ea030f8d7574947f719593b8",
+                "authority_epoch": 1,
+                "decision_hash": "deb028db064565430110ea481a850827eadef2f5c8d6840da99160eb49228711",
+                "reasons": [
+                  "state_hash_mismatch"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": false,
+                "attestation": "ad54169d5edb9a9e4be6b490a1f201c5daba70e3e7dcafaee9e4f908517f3ce0",
+                "authority_epoch": 1,
+                "decision_hash": "deb028db064565430110ea481a850827eadef2f5c8d6840da99160eb49228711",
+                "reasons": [
+                  "state_hash_mismatch"
+                ],
+                "request_id": "request-0001",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          },
+          {
+            "allowed": true,
+            "quorum": 3,
+            "reasons": [],
+            "responses": [
+              {
+                "allowed": true,
+                "attestation": "46f0f36a13109f9a85107e92b6ff1ec4f67d565a1f1c3f9ab7f7a834e3d4a670",
+                "authority_epoch": 1,
+                "decision_hash": "6bd224aa3c234e7b2556fe74f1845151801007adb429b5e9cbce481d8a8eb701",
+                "reasons": [],
+                "request_id": "request-0002",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": true,
+                "attestation": "7c542b34ff142582cac511c593573ca340be394bc1fccea3b748b6c40696fca2",
+                "authority_epoch": 1,
+                "decision_hash": "6bd224aa3c234e7b2556fe74f1845151801007adb429b5e9cbce481d8a8eb701",
+                "reasons": [],
+                "request_id": "request-0002",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": true,
+                "attestation": "bbf6c3de1b3fdc8321d9e59a89532ac15d73cba22a8bffbb30e6d264aa8925d7",
+                "authority_epoch": 1,
+                "decision_hash": "6bd224aa3c234e7b2556fe74f1845151801007adb429b5e9cbce481d8a8eb701",
+                "reasons": [],
+                "request_id": "request-0002",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          },
+          {
+            "allowed": true,
+            "quorum": 3,
+            "reasons": [],
+            "responses": [
+              {
+                "allowed": true,
+                "attestation": "cda6303c5fe27211b976be5648b354867d1302c72935e0902e9f928e024a9f0d",
+                "authority_epoch": 1,
+                "decision_hash": "8534de18a23bffe67b4228804d7e3d89639cd579913ab93624df27ab4f28b674",
+                "reasons": [],
+                "request_id": "request-0003",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-1"
+              },
+              {
+                "allowed": true,
+                "attestation": "7278e587d0d292890657b35b2f3a1f1b9b23bec55e44cb63bd14ece5a8ab86a4",
+                "authority_epoch": 1,
+                "decision_hash": "8534de18a23bffe67b4228804d7e3d89639cd579913ab93624df27ab4f28b674",
+                "reasons": [],
+                "request_id": "request-0003",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-2"
+              },
+              {
+                "allowed": true,
+                "attestation": "54b64b5b54b89b82eaa55884d7b652bd703a120a51b388e69034e2dd5ddb1b33",
+                "authority_epoch": 1,
+                "decision_hash": "8534de18a23bffe67b4228804d7e3d89639cd579913ab93624df27ab4f28b674",
+                "reasons": [],
+                "request_id": "request-0003",
+                "tick": 1,
+                "type": "decision",
+                "verifier_id": "verifier-3"
+              }
+            ],
+            "unavailable": []
+          }
+        ],
+        "quorum": 2
+      }
+    }
+  ],
+  "seed": 1001,
+  "simulated": true
+}

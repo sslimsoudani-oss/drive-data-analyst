@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Continuity Campaign Report v1",
+  "type": "object",
+  "required": ["scenario", "mission_id", "simulated", "verification_mode", "status", "final_state", "authority", "evidence", "timeline", "verifier", "checks", "seed", "expected_status"],
+  "properties": {
+    "scenario": {"type": "string"},
+    "mission_id": {"type": "string"},
+    "simulated": {"type": "boolean"},
+    "verification_mode": {"type": "string", "enum": ["none", "local", "single", "quorum"]},
+    "status": {"type": "string"},
+    "final_state": {"type": "object"},
+    "authority": {"type": "object"},
+    "evidence": {"type": "object"},
+    "timeline": {"type": "object"},
+    "verifier": {"type": "object"},
+    "checks": {"type": "object"},
+    "seed": {"type": "integer", "minimum": 0},
+    "expected_status": {"type": "string"}
+  }
+}

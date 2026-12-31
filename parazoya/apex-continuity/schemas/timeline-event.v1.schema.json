@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Continuity Timeline Event v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["sequence", "tick", "type", "actor", "status", "authority_epoch", "authority_level", "data", "previous_hash", "event_hash"],
+  "properties": {
+    "sequence": {"type": "integer", "minimum": 0},
+    "tick": {"type": "integer", "minimum": 0},
+    "type": {"type": "string"},
+    "actor": {"type": "string"},
+    "status": {"type": "string"},
+    "authority_epoch": {"type": "integer", "minimum": 1},
+    "authority_level": {"type": "string"},
+    "data": {"type": "object"},
+    "previous_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "event_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Continuity Interoperability Envelope v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract", "adapter", "data"],
+  "properties": {
+    "contract": {"type": "string"},
+    "adapter": {"type": "string", "enum": ["parazoya.continuity.interop.v1"]},
+    "data": {"type": "object"}
+  }
+}
