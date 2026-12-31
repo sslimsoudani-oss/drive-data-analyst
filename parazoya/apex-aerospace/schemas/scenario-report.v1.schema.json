@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Aerospace Scenario Report v1",
+  "type": "object",
+  "required": ["scenario", "mission_id", "simulated", "status", "checks", "final_state", "evidence", "decisions", "recovery"],
+  "properties": {
+    "scenario": {"type": "string"},
+    "mission_id": {"type": "string"},
+    "simulated": {"type": "boolean"},
+    "status": {"type": "string", "enum": ["VERIFIED", "HYPOTHESIS", "UNKNOWN", "BLOCKED", "RECOVERY_PENDING", "RECOVERY_VERIFIED"]},
+    "expected_status": {"type": "string", "enum": ["VERIFIED", "HYPOTHESIS", "UNKNOWN", "BLOCKED", "RECOVERY_PENDING", "RECOVERY_VERIFIED"]},
+    "checks": {"type": "object"},
+    "final_state": {"type": "object"},
+    "evidence": {"type": "object"},
+    "decisions": {"type": "object"},
+    "recovery": {"type": "object"},
+    "authority_epoch": {"type": "integer", "minimum": 1}
+  }
+}
