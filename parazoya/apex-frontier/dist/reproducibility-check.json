@@ -1,0 +1,7 @@
+{
+  "byte_identical": true,
+  "first_archive_sha256": "981b9a1350b872101dc266c2d7474d54d1a3515dbefc67dbbb8481766145af88",
+  "method": "package_release.py rerun with identical source and input files; fixed ZIP metadata",
+  "rebuilt_archive_sha256": "981b9a1350b872101dc266c2d7474d54d1a3515dbefc67dbbb8481766145af88",
+  "reproducibility_check_schema": "parazoya.apex.frontier.reproducibility-check.v1"
+}
