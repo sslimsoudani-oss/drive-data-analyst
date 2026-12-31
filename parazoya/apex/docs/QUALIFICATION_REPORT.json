@@ -1,0 +1,28 @@
+{
+  "contract_version": "1.0.0",
+  "demo": {
+    "all_expected": true,
+    "checks": {
+      "approval_enforced": true,
+      "approved_write_completed": true,
+      "arithmetic_completed": true,
+      "evidence_chains_valid": true,
+      "hash_completed": true,
+      "rollback_verified": true
+    }
+  },
+  "environment": {
+    "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+    "python_version": "3.12.16"
+  },
+  "generated_at": "2026-12-31T15:41:43.320909Z",
+  "package": "parazoya-apex",
+  "test_suite": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "success": true,
+    "tests_run": 49
+  },
+  "version": "1.0.0"
+}

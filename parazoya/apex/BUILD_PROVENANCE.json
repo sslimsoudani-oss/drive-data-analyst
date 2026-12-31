@@ -1,0 +1,10 @@
+{
+  "build_timestamp": "2026-12-31T15:42:00.829418Z",
+  "contract_version": "1.0.0",
+  "entrypoint": "PYTHONPATH=src python -m apex",
+  "package": "parazoya-apex",
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+  "python_version": "3.12.16",
+  "source_commit": "0d0757b499325f8613efa936a280c98d8a93d2d5",
+  "version": "1.0.0"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Tool Result v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["call_id", "run_id", "tool", "status"],
+  "properties": {
+    "call_id": {"type": "string", "pattern": "^run-[0-9]{4}-call-[0-9]+$"},
+    "run_id": {"type": "string", "pattern": "^run-[0-9]{4}$"},
+    "tool": {"type": "string", "enum": ["echo", "hash", "calculate", "memory_read", "memory_write"]},
+    "status": {"type": "string", "enum": ["success", "error"]},
+    "result": {"type": "object"},
+    "error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "message"],
+      "properties": {
+        "code": {"type": "string"},
+        "message": {"type": "string"}
+      }
+    }
+  }
+}

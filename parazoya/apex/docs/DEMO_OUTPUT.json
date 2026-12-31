@@ -1,0 +1,245 @@
+{
+  "all_expected": true,
+  "checks": {
+    "approval_enforced": true,
+    "approved_write_completed": true,
+    "arithmetic_completed": true,
+    "evidence_chains_valid": true,
+    "hash_completed": true,
+    "rollback_verified": true
+  },
+  "scenarios": [
+    {
+      "name": "read_only_arithmetic",
+      "result": {
+        "contract_version": "1.0.0",
+        "evidence": {
+          "error": null,
+          "event_count": 4,
+          "valid": true
+        },
+        "failure_reason": null,
+        "goal": "calculate 2 + 3 * 4",
+        "memory": {},
+        "recovery": null,
+        "run_id": "run-0001",
+        "status": "completed",
+        "steps": [
+          {
+            "arguments": {
+              "expression": "2 + 3 * 4"
+            },
+            "call_id": "run-0001-call-1",
+            "policy": {
+              "allowed": true,
+              "reasons": [],
+              "requires_approval": false
+            },
+            "result": {
+              "expression": "2 + 3 * 4",
+              "result": 14
+            },
+            "sequence": 1,
+            "status": "success",
+            "tool": "calculate"
+          }
+        ]
+      }
+    },
+    {
+      "name": "read_only_hash",
+      "result": {
+        "contract_version": "1.0.0",
+        "evidence": {
+          "error": null,
+          "event_count": 8,
+          "valid": true
+        },
+        "failure_reason": null,
+        "goal": "hash apex",
+        "memory": {},
+        "recovery": null,
+        "run_id": "run-0002",
+        "status": "completed",
+        "steps": [
+          {
+            "arguments": {
+              "text": "apex"
+            },
+            "call_id": "run-0002-call-1",
+            "policy": {
+              "allowed": true,
+              "reasons": [],
+              "requires_approval": false
+            },
+            "result": {
+              "algorithm": "sha256",
+              "digest": "846be5fc541c5039f7972c6f0a054a3460d3f4b3ee3541991baee4027465abdb"
+            },
+            "sequence": 1,
+            "status": "success",
+            "tool": "hash"
+          }
+        ]
+      }
+    },
+    {
+      "name": "approved_write_and_recall",
+      "result": {
+        "contract_version": "1.0.0",
+        "evidence": {
+          "error": null,
+          "event_count": 6,
+          "valid": true
+        },
+        "failure_reason": null,
+        "goal": "remember answer=42 && recall answer",
+        "memory": {
+          "answer": "42"
+        },
+        "recovery": null,
+        "run_id": "run-0001",
+        "status": "completed",
+        "steps": [
+          {
+            "arguments": {
+              "key": "answer",
+              "value": "42"
+            },
+            "call_id": "run-0001-call-1",
+            "policy": {
+              "allowed": true,
+              "reasons": [
+                "write_requires_approval"
+              ],
+              "requires_approval": true
+            },
+            "result": {
+              "key": "answer",
+              "written": true
+            },
+            "sequence": 1,
+            "status": "success",
+            "tool": "memory_write"
+          },
+          {
+            "arguments": {
+              "key": "answer"
+            },
+            "call_id": "run-0001-call-2",
+            "policy": {
+              "allowed": true,
+              "reasons": [],
+              "requires_approval": false
+            },
+            "result": {
+              "key": "answer",
+              "value": "42"
+            },
+            "sequence": 2,
+            "status": "success",
+            "tool": "memory_read"
+          }
+        ]
+      }
+    },
+    {
+      "name": "verified_rollback",
+      "result": {
+        "contract_version": "1.0.0",
+        "evidence": {
+          "error": null,
+          "event_count": 7,
+          "valid": true
+        },
+        "failure_reason": "division_by_zero",
+        "goal": "remember answer=42 && calculate 1/0",
+        "memory": {},
+        "recovery": {
+          "checkpoint_id": "ec268161a9eba8372d562268",
+          "memory_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "verified": true
+        },
+        "run_id": "run-0001",
+        "status": "rolled_back",
+        "steps": [
+          {
+            "arguments": {
+              "key": "answer",
+              "value": "42"
+            },
+            "call_id": "run-0001-call-1",
+            "policy": {
+              "allowed": true,
+              "reasons": [
+                "write_requires_approval"
+              ],
+              "requires_approval": true
+            },
+            "result": {
+              "key": "answer",
+              "written": true
+            },
+            "sequence": 1,
+            "status": "success",
+            "tool": "memory_write"
+          },
+          {
+            "arguments": {
+              "expression": "1/0"
+            },
+            "call_id": "run-0001-call-2",
+            "error": {
+              "code": "division_by_zero",
+              "message": "division by zero"
+            },
+            "policy": {
+              "allowed": true,
+              "reasons": [],
+              "requires_approval": false
+            },
+            "sequence": 2,
+            "status": "error",
+            "tool": "calculate"
+          }
+        ]
+      }
+    },
+    {
+      "name": "approval_required",
+      "result": {
+        "contract_version": "1.0.0",
+        "evidence": {
+          "error": null,
+          "event_count": 3,
+          "valid": true
+        },
+        "failure_reason": "approval_required",
+        "goal": "remember answer=42",
+        "memory": {},
+        "recovery": null,
+        "run_id": "run-0001",
+        "status": "approval_required",
+        "steps": [
+          {
+            "arguments": {
+              "key": "answer",
+              "value": "42"
+            },
+            "call_id": "run-0001-call-1",
+            "policy": {
+              "allowed": true,
+              "reasons": [
+                "write_requires_approval"
+              ],
+              "requires_approval": true
+            },
+            "sequence": 1,
+            "status": "approval_required",
+            "tool": "memory_write"
+          }
+        ]
+      }
+    }
+  ]
+}
