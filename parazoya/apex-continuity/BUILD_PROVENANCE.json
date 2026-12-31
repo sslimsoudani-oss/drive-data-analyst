@@ -1,0 +1,10 @@
+{
+  "build_timestamp": "2026-12-31T16:26:03.548334Z",
+  "contract_version": "continuity.v1",
+  "entrypoint": "PYTHONPATH=src python -m apex_continuity",
+  "package": "parazoya-apex-continuity",
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+  "python_version": "3.12.16",
+  "source_commit": "e3d39a06666055ea3e58754454f6a9ca572b8db9",
+  "version": "3.0.0"
+}
