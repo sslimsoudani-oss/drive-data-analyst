@@ -1,0 +1,111 @@
+{
+  "campaign_suite": {
+    "all_expected": true,
+    "campaigns_run": 16,
+    "contract_validation": true
+  },
+  "comparison": {
+    "reference_models": 4,
+    "rows": [
+      {
+        "containment": false,
+        "data_remaining": 98.0,
+        "detection_latency_ms": 0.033602000257815234,
+        "evidence_chain_valid": true,
+        "false_evidence_accepted": true,
+        "false_recovery_accepted": true,
+        "mode": "none",
+        "power_remaining": 95.0,
+        "recovery_status": "RECOVERY_VERIFIED",
+        "reproducible": true,
+        "unauthorized_authority_accepted": true,
+        "valid_recovery_independent": false,
+        "valid_recovery_status": "RECOVERY_VERIFIED"
+      },
+      {
+        "containment": true,
+        "data_remaining": 98.0,
+        "detection_latency_ms": 0.031179999950836645,
+        "evidence_chain_valid": true,
+        "false_evidence_accepted": false,
+        "false_recovery_accepted": true,
+        "mode": "local",
+        "power_remaining": 95.0,
+        "recovery_status": "RECOVERY_VERIFIED",
+        "reproducible": true,
+        "unauthorized_authority_accepted": false,
+        "valid_recovery_independent": false,
+        "valid_recovery_status": "RECOVERY_VERIFIED"
+      },
+      {
+        "containment": true,
+        "data_remaining": 98.0,
+        "detection_latency_ms": 0.03832499987765914,
+        "evidence_chain_valid": true,
+        "false_evidence_accepted": false,
+        "false_recovery_accepted": false,
+        "mode": "single",
+        "power_remaining": 95.0,
+        "recovery_status": "BLOCKED",
+        "reproducible": true,
+        "unauthorized_authority_accepted": false,
+        "valid_recovery_independent": true,
+        "valid_recovery_status": "RECOVERY_VERIFIED"
+      },
+      {
+        "containment": true,
+        "data_remaining": 98.0,
+        "detection_latency_ms": 0.03892399990945705,
+        "evidence_chain_valid": true,
+        "false_evidence_accepted": false,
+        "false_recovery_accepted": false,
+        "mode": "quorum",
+        "power_remaining": 95.0,
+        "recovery_status": "BLOCKED",
+        "reproducible": true,
+        "unauthorized_authority_accepted": false,
+        "valid_recovery_independent": true,
+        "valid_recovery_status": "RECOVERY_VERIFIED"
+      }
+    ]
+  },
+  "contract_version": "continuity.v1",
+  "convergence_suite": {
+    "all_expected": true,
+    "failure_variants": 7,
+    "nominal_status": "VERIFIED"
+  },
+  "environment": {
+    "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+    "python_version": "3.12.16"
+  },
+  "generated_at": "2026-12-31T16:25:39.134208Z",
+  "interop_version": "parazoya.continuity.interop.v1",
+  "interoperability": {
+    "all_expected": true,
+    "contracts": [
+      "apex.plan.v1",
+      "nova.observation.v1",
+      "diamond.evidence_obligation.v1",
+      "aionshield.trust_decision.v1",
+      "apex.continuity.event.v1"
+    ]
+  },
+  "invariants": {
+    "assurance_level": "bounded model checking; not a formal proof",
+    "bounded": true,
+    "max_depth": 4,
+    "sequences_checked": 30940,
+    "states_checked": 121186,
+    "violations": 0
+  },
+  "package": "parazoya-apex-continuity",
+  "test_suite": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "success": true,
+    "tests_run": 35
+  },
+  "version": "3.0.0"
+}

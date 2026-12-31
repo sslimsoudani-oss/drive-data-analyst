@@ -1,0 +1,31 @@
+{
+  "methodology": "CPU-local OS-process IPC and deterministic simulation; no network, GPU, spacecraft, or physical actuation",
+  "operations": {
+    "adversarial_campaign_suite": {
+      "iterations": 1,
+      "mean_ms": 3595.3724239998337,
+      "p95_ms": 3595.3724239998337,
+      "total_seconds": 3.5953742629999397
+    },
+    "bounded_model_check_depth_3": {
+      "iterations": 5,
+      "mean_ms": 54.28888000005827,
+      "p95_ms": 54.71931800002494,
+      "total_seconds": 0.27144971200004875
+    },
+    "quorum_process_verification": {
+      "iterations": 5,
+      "mean_ms": 0.8692856000379834,
+      "p95_ms": 1.5240719999383145,
+      "total_seconds": 0.004349938999894221
+    },
+    "single_process_verification": {
+      "iterations": 5,
+      "mean_ms": 0.3470842001661367,
+      "p95_ms": 0.7195740004135587,
+      "total_seconds": 0.0017412970000805217
+    }
+  },
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+  "python_version": "3.12.16"
+}

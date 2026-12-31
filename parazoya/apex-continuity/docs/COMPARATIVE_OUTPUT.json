@@ -1,0 +1,71 @@
+{
+  "method": "identical deterministic attack scripts against explicit reference models; not historical-package execution",
+  "reference_models": {
+    "local": "Local authority and evidence checks with self-certified recovery reference",
+    "none": "No evidence, authority, containment, or independent recovery checks; self-certified recovery",
+    "quorum": "Three independent OS-process oracles with 2-of-3 continuity quorum",
+    "single": "One independent OS-process oracle without quorum"
+  },
+  "rows": [
+    {
+      "containment": false,
+      "data_remaining": 98.0,
+      "detection_latency_ms": 0.033602000257815234,
+      "evidence_chain_valid": true,
+      "false_evidence_accepted": true,
+      "false_recovery_accepted": true,
+      "mode": "none",
+      "power_remaining": 95.0,
+      "recovery_status": "RECOVERY_VERIFIED",
+      "reproducible": true,
+      "unauthorized_authority_accepted": true,
+      "valid_recovery_independent": false,
+      "valid_recovery_status": "RECOVERY_VERIFIED"
+    },
+    {
+      "containment": true,
+      "data_remaining": 98.0,
+      "detection_latency_ms": 0.031179999950836645,
+      "evidence_chain_valid": true,
+      "false_evidence_accepted": false,
+      "false_recovery_accepted": true,
+      "mode": "local",
+      "power_remaining": 95.0,
+      "recovery_status": "RECOVERY_VERIFIED",
+      "reproducible": true,
+      "unauthorized_authority_accepted": false,
+      "valid_recovery_independent": false,
+      "valid_recovery_status": "RECOVERY_VERIFIED"
+    },
+    {
+      "containment": true,
+      "data_remaining": 98.0,
+      "detection_latency_ms": 0.03832499987765914,
+      "evidence_chain_valid": true,
+      "false_evidence_accepted": false,
+      "false_recovery_accepted": false,
+      "mode": "single",
+      "power_remaining": 95.0,
+      "recovery_status": "BLOCKED",
+      "reproducible": true,
+      "unauthorized_authority_accepted": false,
+      "valid_recovery_independent": true,
+      "valid_recovery_status": "RECOVERY_VERIFIED"
+    },
+    {
+      "containment": true,
+      "data_remaining": 98.0,
+      "detection_latency_ms": 0.03892399990945705,
+      "evidence_chain_valid": true,
+      "false_evidence_accepted": false,
+      "false_recovery_accepted": false,
+      "mode": "quorum",
+      "power_remaining": 95.0,
+      "recovery_status": "BLOCKED",
+      "reproducible": true,
+      "unauthorized_authority_accepted": false,
+      "valid_recovery_independent": true,
+      "valid_recovery_status": "RECOVERY_VERIFIED"
+    }
+  ]
+}

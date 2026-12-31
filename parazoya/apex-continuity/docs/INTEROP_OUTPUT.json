@@ -1,0 +1,78 @@
+{
+  "all_expected": true,
+  "contracts": [
+    "apex.plan.v1",
+    "nova.observation.v1",
+    "diamond.evidence_obligation.v1",
+    "aionshield.trust_decision.v1",
+    "apex.continuity.event.v1"
+  ],
+  "envelopes": {
+    "aion_shield": {
+      "adapter": "parazoya.continuity.interop.v1",
+      "contract": "aionshield.trust_decision.v1",
+      "data": {
+        "decision_id": "event-0000",
+        "evidence_hash": "b6016ccf690e3ab1116b47a2e583b0ca235f605329ded76e30b760a1c2039504",
+        "policy": "least_authority_and_independent_verification",
+        "trust_status": "VERIFIED"
+      }
+    },
+    "apex": {
+      "adapter": "parazoya.continuity.interop.v1",
+      "contract": "apex.plan.v1",
+      "data": {
+        "mission_id": "mock",
+        "remaining_tasks": [
+          "sense"
+        ]
+      }
+    },
+    "diamond": {
+      "adapter": "parazoya.continuity.interop.v1",
+      "contract": "diamond.evidence_obligation.v1",
+      "data": {
+        "obligation_id": "c2e85f5995dff083acf26db38c9fbb2b2c0e7ba05411f8a14e4b4a3df0e9e572",
+        "record_hash": "0837aa62c81711512471a0835d9f8a2c13a829c8289e237e515983a565ed4343",
+        "record_id": "d4e679a4d203341724d7387c",
+        "recovery_required": true,
+        "required_status": "VERIFIED",
+        "subject": "sensor.status"
+      }
+    },
+    "genesis": {
+      "data": {
+        "adapter": "parazoya.continuity.interop.v1",
+        "contract": "apex.continuity.event.v1",
+        "event": {
+          "actor": "alpha",
+          "authority_epoch": 1,
+          "authority_level": "LOCAL",
+          "data": {},
+          "event_hash": "b6016ccf690e3ab1116b47a2e583b0ca235f605329ded76e30b760a1c2039504",
+          "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "sequence": 0,
+          "status": "VERIFIED",
+          "tick": 0,
+          "type": "mock"
+        }
+      },
+      "datacontenttype": "application/json",
+      "id": "event-0000",
+      "source": "parazoya/apex-continuity",
+      "specversion": "1.0",
+      "type": "parazoya.apex.continuity.event.v1"
+    },
+    "nova": {
+      "adapter": "parazoya.continuity.interop.v1",
+      "contract": "nova.observation.v1",
+      "data": {
+        "mission_id": "mock",
+        "observed_tick": 0,
+        "subject": "sensor.status",
+        "uncertainty": 0.05,
+        "value": "nominal"
+      }
+    }
+  }
+}

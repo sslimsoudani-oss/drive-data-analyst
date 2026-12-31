@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Continuity Evidence Record v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_id", "sequence", "source", "subject", "value", "observed_tick", "ttl", "status", "metadata", "causal_parent", "payload_hash", "previous_hash", "record_hash"],
+  "properties": {
+    "record_id": {"type": "string", "pattern": "^[0-9a-f]{24}$"},
+    "sequence": {"type": "integer", "minimum": 0},
+    "source": {"type": "string"},
+    "subject": {"type": "string"},
+    "value": {},
+    "observed_tick": {"type": "integer", "minimum": 0},
+    "ttl": {"type": "integer", "minimum": 0},
+    "status": {"type": "string"},
+    "metadata": {"type": "object"},
+    "causal_parent": {"type": ["string", "null"]},
+    "payload_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "previous_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "record_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

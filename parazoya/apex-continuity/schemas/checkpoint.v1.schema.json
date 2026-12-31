@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Continuity Checkpoint v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["checkpoint_id", "label", "state", "state_hash", "evidence_head", "authority_epoch", "created_tick", "causal_parent", "checkpoint_hash"],
+  "properties": {
+    "checkpoint_id": {"type": "string", "pattern": "^cp-[0-9]{4}$"},
+    "label": {"type": "string"},
+    "state": {"type": "object"},
+    "state_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "evidence_head": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "authority_epoch": {"type": "integer", "minimum": 1},
+    "created_tick": {"type": "integer", "minimum": 0},
+    "causal_parent": {"type": ["string", "null"]},
+    "checkpoint_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

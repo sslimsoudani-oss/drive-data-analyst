@@ -1,0 +1,40 @@
+test_mock_round_trip (test_adapters.AdapterTests.test_mock_round_trip) ... ok
+test_schema_and_version_rejection (test_adapters.AdapterTests.test_schema_and_version_rejection) ... ok
+test_rotation_and_revocation (test_authority.AuthorityTests.test_rotation_and_revocation) ... ok
+test_tamper_mismatch_expiry_and_resources (test_authority.AuthorityTests.test_tamper_mismatch_expiry_and_resources) ... ok
+test_valid_and_schema (test_authority.AuthorityTests.test_valid_and_schema) ... ok
+test_interoperability (test_cli.CliTests.test_interoperability) ... ok
+test_invariants (test_cli.CliTests.test_invariants) ... ok
+test_single_campaign (test_cli.CliTests.test_single_campaign) ... ok
+test_version (test_cli.CliTests.test_version) ... ok
+test_common_mode_state_corruption_is_detected (test_cluster.ClusterTests.test_common_mode_state_corruption_is_detected) ... ok
+test_oracle_disagreement_has_no_quorum (test_cluster.ClusterTests.test_oracle_disagreement_has_no_quorum) ... ok
+test_separate_processes_and_quorum (test_cluster.ClusterTests.test_separate_processes_and_quorum) ... ok
+test_verifier_unavailability_fails_closed (test_cluster.ClusterTests.test_verifier_unavailability_fails_closed) ... ok
+test_reference_model_differences_are_measured (test_comparison.ComparisonTests.test_reference_model_differences_are_measured) ... ok
+test_complete_chain_and_every_failure_transition (test_convergence.ConvergenceTests.test_complete_chain_and_every_failure_transition) ... ok
+test_bounded_model_check_has_no_violations (test_invariants.InvariantTests.test_bounded_model_check_has_no_violations) ... ok
+test_each_invariant_is_machine_checkable (test_invariants.InvariantTests.test_each_invariant_is_machine_checkable) ... ok
+test_self_certified_recovery_cannot_be_overridden (test_invariants.InvariantTests.test_self_certified_recovery_cannot_be_overridden) ... ok
+test_contradiction_and_tamper (test_ledger.LedgerTests.test_contradiction_and_tamper) ... ok
+test_fresh_verified_and_schema (test_ledger.LedgerTests.test_fresh_verified_and_schema) ... ok
+test_quarantine_preserves_history_but_restricts_current_evidence (test_ledger.LedgerTests.test_quarantine_preserves_history_but_restricts_current_evidence) ... ok
+test_replay_and_causal_parent (test_ledger.LedgerTests.test_replay_and_causal_parent) ... ok
+test_stale_and_future_are_unknown (test_ledger.LedgerTests.test_stale_and_future_are_unknown) ... ok
+test_false_sensor_stale_epoch_and_clock_skew (test_oracle.OracleTests.test_false_sensor_stale_epoch_and_clock_skew) ... ok
+test_false_state_and_self_certification_rejected (test_oracle.OracleTests.test_false_state_and_self_certification_rejected) ... ok
+test_recovery_requires_visible_failure (test_oracle.OracleTests.test_recovery_requires_visible_failure) ... ok
+test_valid_continuity_proof (test_oracle.OracleTests.test_valid_continuity_proof) ... ok
+test_deterministic_random_event_sequences_fail_closed (test_properties.PropertyTests.test_deterministic_random_event_sequences_fail_closed) ... ok
+test_epoch_rotation_and_human_resume (test_runtime.RuntimeTests.test_epoch_rotation_and_human_resume) ... ok
+test_false_recovery_is_rejected_and_failure_remains (test_runtime.RuntimeTests.test_false_recovery_is_rejected_and_failure_remains) ... ok
+test_nominal_quorum_mission (test_runtime.RuntimeTests.test_nominal_quorum_mission) ... ok
+test_post_recovery_actions_still_require_quorum (test_runtime.RuntimeTests.test_post_recovery_actions_still_require_quorum) ... ok
+test_quarantine_and_replan (test_runtime.RuntimeTests.test_quarantine_and_replan) ... ok
+test_all_adversarial_campaigns (test_simulator.SimulatorTests.test_all_adversarial_campaigns) ... ok
+test_campaign_outcomes_are_not_all_successes (test_simulator.SimulatorTests.test_campaign_outcomes_are_not_all_successes) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 13.807s
+
+OK
