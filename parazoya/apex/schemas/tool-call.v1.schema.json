@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Tool Call v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["call_id", "run_id", "tool", "arguments"],
+  "properties": {
+    "call_id": {"type": "string", "pattern": "^run-[0-9]{4}-call-[0-9]+$"},
+    "run_id": {"type": "string", "pattern": "^run-[0-9]{4}$"},
+    "tool": {"type": "string", "enum": ["echo", "hash", "calculate", "memory_read", "memory_write"]},
+    "arguments": {"type": "object"}
+  }
+}

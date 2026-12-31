@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Event v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["event_id", "run_id", "sequence", "timestamp", "type", "data", "previous_hash", "event_hash"],
+  "properties": {
+    "event_id": {"type": "string", "pattern": "^[0-9a-f]{24}$"},
+    "run_id": {"type": "string", "pattern": "^run-[0-9]{4}$"},
+    "sequence": {"type": "integer", "minimum": 0},
+    "timestamp": {"type": "string"},
+    "type": {"type": "string"},
+    "data": {"type": "object"},
+    "previous_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "event_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

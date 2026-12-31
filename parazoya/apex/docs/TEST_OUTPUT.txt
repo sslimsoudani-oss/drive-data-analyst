@@ -1,0 +1,54 @@
+test_demo (test_cli.CliTests.test_demo) ... ok
+test_run_blocked (test_cli.CliTests.test_run_blocked) ... ok
+test_run_success (test_cli.CliTests.test_run_success) ... ok
+test_version (test_cli.CliTests.test_version) ... ok
+test_all_schemas_load (test_contracts.ContractTests.test_all_schemas_load) ... ok
+test_event_validation_rejects_extra_property (test_contracts.ContractTests.test_event_validation_rejects_extra_property) ... ok
+test_memory_record_validation (test_contracts.ContractTests.test_memory_record_validation) ... ok
+test_run_manifest_validation (test_contracts.ContractTests.test_run_manifest_validation) ... ok
+test_tool_call_validation (test_contracts.ContractTests.test_tool_call_validation) ... ok
+test_tool_result_validation (test_contracts.ContractTests.test_tool_result_validation) ... ok
+test_approval_is_required (test_engine.EngineTests.test_approval_is_required) ... ok
+test_approved_write_and_recall (test_engine.EngineTests.test_approved_write_and_recall) ... ok
+test_default_write_is_blocked (test_engine.EngineTests.test_default_write_is_blocked) ... ok
+test_evidence_tamper_detected_after_run (test_engine.EngineTests.test_evidence_tamper_detected_after_run) ... ok
+test_failed_mutation_rolls_back (test_engine.EngineTests.test_failed_mutation_rolls_back) ... ok
+test_invalid_goal (test_engine.EngineTests.test_invalid_goal) ... ok
+test_max_steps_enforced (test_engine.EngineTests.test_max_steps_enforced) ... ok
+test_read_only_goal_completes (test_engine.EngineTests.test_read_only_goal_completes) ... ok
+test_adapter_rejects_wrong_version (test_evidence.EvidenceTests.test_adapter_rejects_wrong_version) ... ok
+test_adapter_round_trip (test_evidence.EvidenceTests.test_adapter_round_trip) ... ok
+test_broken_link_detected (test_evidence.EvidenceTests.test_broken_link_detected) ... ok
+test_events_match_contract (test_evidence.EvidenceTests.test_events_match_contract) ... ok
+test_hash_chain_verifies (test_evidence.EvidenceTests.test_hash_chain_verifies) ... ok
+test_tampered_event_detected (test_evidence.EvidenceTests.test_tampered_event_detected) ... ok
+test_approver_exception_fails_closed (test_fault_injection.FaultInjectionTests.test_approver_exception_fails_closed) ... ok
+test_corrupted_checkpoint_blocks_restore (test_fault_injection.FaultInjectionTests.test_corrupted_checkpoint_blocks_restore) ... ok
+test_missing_checkpoint_blocks_restore (test_fault_injection.FaultInjectionTests.test_missing_checkpoint_blocks_restore) ... ok
+test_tool_exception_is_contained (test_fault_injection.FaultInjectionTests.test_tool_exception_is_contained) ... ok
+test_checkpoint_restore_verifies_hash (test_memory_recovery.MemoryRecoveryTests.test_checkpoint_restore_verifies_hash) ... ok
+test_expected_hash_mismatch_rejected (test_memory_recovery.MemoryRecoveryTests.test_expected_hash_mismatch_rejected) ... ok
+test_invalid_key_rejected (test_memory_recovery.MemoryRecoveryTests.test_invalid_key_rejected) ... ok
+test_persistent_store_reloads (test_memory_recovery.MemoryRecoveryTests.test_persistent_store_reloads) ... ok
+test_set_get_and_keys (test_memory_recovery.MemoryRecoveryTests.test_set_get_and_keys) ... ok
+test_snapshot_restore (test_memory_recovery.MemoryRecoveryTests.test_snapshot_restore) ... ok
+test_tampered_checkpoint_rejected (test_memory_recovery.MemoryRecoveryTests.test_tampered_checkpoint_rejected) ... ok
+test_allowlist_enforced (test_policy.PolicyTests.test_allowlist_enforced) ... ok
+test_oversized_arguments_denied (test_policy.PolicyTests.test_oversized_arguments_denied) ... ok
+test_read_tool_allowed_by_default (test_policy.PolicyTests.test_read_tool_allowed_by_default) ... ok
+test_unknown_tool_denied (test_policy.PolicyTests.test_unknown_tool_denied) ... ok
+test_write_disabled_by_default (test_policy.PolicyTests.test_write_disabled_by_default) ... ok
+test_write_requires_approval_when_enabled (test_policy.PolicyTests.test_write_requires_approval_when_enabled) ... ok
+test_arithmetic_precedence (test_tools.ToolTests.test_arithmetic_precedence) ... ok
+test_division_by_zero (test_tools.ToolTests.test_division_by_zero) ... ok
+test_echo_requires_string (test_tools.ToolTests.test_echo_requires_string) ... ok
+test_hash_known_value (test_tools.ToolTests.test_hash_known_value) ... ok
+test_rejects_complex_result (test_tools.ToolTests.test_rejects_complex_result) ... ok
+test_rejects_function_calls (test_tools.ToolTests.test_rejects_function_calls) ... ok
+test_rejects_large_constant (test_tools.ToolTests.test_rejects_large_constant) ... ok
+test_unary_and_floor_division (test_tools.ToolTests.test_unary_and_floor_division) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.030s
+
+OK
