@@ -1,0 +1,10 @@
+{
+  "build_timestamp": "2026-12-31T15:53:04.922731Z",
+  "contract_version": "aerospace.v1",
+  "entrypoint": "PYTHONPATH=src python -m apex_aerospace",
+  "package": "parazoya-apex-aerospace",
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+  "python_version": "3.12.16",
+  "source_commit": "c683de7c62a75a4ef1999412c9ed6e54ffd6c208",
+  "version": "2.0.0"
+}

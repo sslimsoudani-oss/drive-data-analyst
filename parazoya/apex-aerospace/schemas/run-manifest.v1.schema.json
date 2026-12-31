@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Aerospace Run Manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["package", "version", "contract_version", "source_commit", "build_timestamp", "python_version", "platform"],
+  "properties": {
+    "package": {"type": "string", "enum": ["parazoya-apex-aerospace"]},
+    "version": {"type": "string"},
+    "contract_version": {"type": "string"},
+    "source_commit": {"type": "string", "pattern": "^([0-9a-f]{40}|unavailable)$"},
+    "build_timestamp": {"type": "string"},
+    "python_version": {"type": "string"},
+    "platform": {"type": "string"},
+    "entrypoint": {"type": "string"}
+  }
+}

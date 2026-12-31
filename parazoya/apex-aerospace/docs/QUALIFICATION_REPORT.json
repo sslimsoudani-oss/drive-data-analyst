@@ -1,0 +1,40 @@
+{
+  "contract_version": "aerospace.v1",
+  "environment": {
+    "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+    "python_version": "3.12.16"
+  },
+  "generated_at": "2026-12-31T15:52:40.158086Z",
+  "interop_version": "parazoya.interop.v1",
+  "interoperability": {
+    "all_expected": true,
+    "contracts": [
+      "nova.observation.v1",
+      "diamond.evidence_obligation.v1",
+      "aionshield.trust_decision.v1",
+      "apex.aerospace.decision.v1"
+    ]
+  },
+  "package": "parazoya-apex-aerospace",
+  "scenario_suite": {
+    "all_expected": true,
+    "contract_validation": true,
+    "scenarios_run": 10,
+    "status_coverage": [
+      "BLOCKED",
+      "HYPOTHESIS",
+      "RECOVERY_PENDING",
+      "RECOVERY_VERIFIED",
+      "UNKNOWN",
+      "VERIFIED"
+    ]
+  },
+  "test_suite": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "success": true,
+    "tests_run": 59
+  },
+  "version": "2.0.0"
+}

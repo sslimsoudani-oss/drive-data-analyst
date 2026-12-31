@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APEX Aerospace Decision Record v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["decision_id", "sequence", "agent", "action", "status", "inputs", "output", "previous_hash", "node_hash"],
+  "properties": {
+    "decision_id": {"type": "string"},
+    "sequence": {"type": "integer", "minimum": 0},
+    "agent": {"type": "string"},
+    "action": {"type": "string"},
+    "status": {"type": "string", "enum": ["VERIFIED", "HYPOTHESIS", "UNKNOWN", "BLOCKED", "RECOVERY_PENDING", "RECOVERY_VERIFIED"]},
+    "inputs": {"type": "object"},
+    "output": {"type": "object"},
+    "previous_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "node_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}
