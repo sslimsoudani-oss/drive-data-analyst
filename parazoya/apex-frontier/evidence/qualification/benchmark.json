@@ -1,0 +1,67 @@
+{
+  "benchmark_schema": "parazoya.apex.frontier.benchmark.v1",
+  "environment": {
+    "cpu_count": 5,
+    "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "methodology": {
+    "clock": "time.perf_counter",
+    "comparison": "reference models are separate; latency is not a safety claim",
+    "environment": "local CPU, offline, Python standard library",
+    "memory": "tracemalloc traced peak; not RSS or hardware isolation measurement",
+    "timed_runs": 3,
+    "warmup_runs": 1
+  },
+  "product_version": "4.0.0",
+  "scenarios": {
+    "false_recovery_rejection": {
+      "max_ms": 283.7646,
+      "mean_ms": 267.4936,
+      "median_ms": 264.1634,
+      "min_ms": 254.5528,
+      "samples_ms": [
+        283.7646,
+        254.5528,
+        264.1634
+      ],
+      "traced_peak_bytes": 107186
+    },
+    "full_campaign_suite": {
+      "max_ms": 4783.5328,
+      "mean_ms": 4710.1164,
+      "median_ms": 4764.5858,
+      "min_ms": 4582.2307,
+      "samples_ms": [
+        4783.5328,
+        4764.5858,
+        4582.2307
+      ],
+      "traced_peak_bytes": 548160
+    },
+    "nominal_mission": {
+      "max_ms": 276.8228,
+      "mean_ms": 272.4783,
+      "median_ms": 273.9213,
+      "min_ms": 266.6909,
+      "samples_ms": [
+        266.6909,
+        273.9213,
+        276.8228
+      ],
+      "traced_peak_bytes": 107245
+    },
+    "verified_recovery": {
+      "max_ms": 287.2,
+      "mean_ms": 278.528,
+      "median_ms": 283.5374,
+      "min_ms": 264.8465,
+      "samples_ms": [
+        287.2,
+        283.5374,
+        264.8465
+      ],
+      "traced_peak_bytes": 107186
+    }
+  }
+}

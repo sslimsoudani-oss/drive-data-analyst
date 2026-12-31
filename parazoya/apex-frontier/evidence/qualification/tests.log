@@ -1,0 +1,48 @@
+test_authority_increase_requires_complete_context (test_adaptive.AdaptiveTrustTests.test_authority_increase_requires_complete_context) ... ok
+test_ceiling_is_minimum_of_dimensions (test_adaptive.AdaptiveTrustTests.test_ceiling_is_minimum_of_dimensions) ... ok
+test_invalid_or_conflicting_evidence_blocks_evidence_dimension (test_adaptive.AdaptiveTrustTests.test_invalid_or_conflicting_evidence_blocks_evidence_dimension) ... ok
+test_levels_and_clamping (test_adaptive.AdaptiveTrustTests.test_levels_and_clamping) ... ok
+test_objective_preservation_rules (test_adaptive.AdaptiveTrustTests.test_objective_preservation_rules) ... ok
+test_phase_and_recovery_ceilings (test_adaptive.AdaptiveTrustTests.test_phase_and_recovery_ceilings) ... ok
+test_epoch_expiry_resources_and_revocation (test_authority_ledger.AuthorityTests.test_epoch_expiry_resources_and_revocation) ... ok
+test_tampering_and_identity_mismatch_are_denied (test_authority_ledger.AuthorityTests.test_tampering_and_identity_mismatch_are_denied) ... ok
+test_valid_envelope (test_authority_ledger.AuthorityTests.test_valid_envelope) ... ok
+test_assessment_conflict_staleness_hypothesis_and_quarantine (test_authority_ledger.LedgerTests.test_assessment_conflict_staleness_hypothesis_and_quarantine) ... ok
+test_chain_and_timeline_verification (test_authority_ledger.LedgerTests.test_chain_and_timeline_verification) ... ok
+test_replay_and_causal_parent_checks (test_authority_ledger.LedgerTests.test_replay_and_causal_parent_checks) ... ok
+test_tamper_detection (test_authority_ledger.LedgerTests.test_tamper_detection) ... ok
+test_demo_command (test_cli.CliTests.test_demo_command) ... ok
+test_schema_and_model_commands (test_cli.CliTests.test_schema_and_model_commands) ... ok
+test_single_report_dashboard_command (test_cli.CliTests.test_single_report_dashboard_command) ... ok
+test_dashboard_contains_actual_report_data_and_no_external_assets (test_contracts_convergence_ui.CommandCenterTests.test_dashboard_contains_actual_report_data_and_no_external_assets) ... ok
+test_dossier_hash_and_file_generation (test_contracts_convergence_ui.CommandCenterTests.test_dossier_hash_and_file_generation) ... ok
+test_interop_round_trip_and_version_rejection (test_contracts_convergence_ui.ContractTests.test_interop_round_trip_and_version_rejection) ... ok
+test_mission_schema_rejects_missing_required_fields (test_contracts_convergence_ui.ContractTests.test_mission_schema_rejects_missing_required_fields) ... ok
+test_schema_manifest_and_loading (test_contracts_convergence_ui.ContractTests.test_schema_manifest_and_loading) ... ok
+test_nominal_chain_and_all_injected_failures (test_contracts_convergence_ui.ConvergenceTests.test_nominal_chain_and_all_injected_failures) ... ok
+test_unknown_failure_point_is_rejected (test_contracts_convergence_ui.ConvergenceTests.test_unknown_failure_point_is_rejected) ... ok
+test_bounded_model_check_has_no_observed_violations (test_invariants.InvariantTests.test_bounded_model_check_has_no_observed_violations) ... ok
+test_depth_bounds_are_enforced (test_invariants.InvariantTests.test_depth_bounds_are_enforced) ... ok
+test_rejected_event_fails_closed_and_remains_visible (test_invariants.InvariantTests.test_rejected_event_fails_closed_and_remains_visible) ... ok
+test_ten_machine_checkable_invariants_are_declared (test_invariants.InvariantTests.test_ten_machine_checkable_invariants_are_declared) ... ok
+test_trust_ceiling_cannot_exceed_dimension (test_invariants.InvariantTests.test_trust_ceiling_cannot_exceed_dimension) ... ok
+test_false_evidence_is_blocked (test_runtime.FrontierRuntimeTests.test_false_evidence_is_blocked) ... ok
+test_false_recovery_claim_is_rejected (test_runtime.FrontierRuntimeTests.test_false_recovery_claim_is_rejected) ... ok
+test_fault_recovery_and_failure_preservation (test_runtime.FrontierRuntimeTests.test_fault_recovery_and_failure_preservation) ... ok
+test_human_denial_then_approved_resumption (test_runtime.FrontierRuntimeTests.test_human_denial_then_approved_resumption) ... ok
+test_nominal_mission_uses_independent_processes (test_runtime.FrontierRuntimeTests.test_nominal_mission_uses_independent_processes) ... ok
+test_objective_gate_blocks_science_threshold_crossing (test_runtime.FrontierRuntimeTests.test_objective_gate_blocks_science_threshold_crossing) ... ok
+test_partial_observability_fails_closed (test_runtime.FrontierRuntimeTests.test_partial_observability_fails_closed) ... ok
+test_quorum_rejects_invalid_attestation (test_runtime.FrontierRuntimeTests.test_quorum_rejects_invalid_attestation) ... ok
+test_reference_modes_have_distinct_recovery_behavior (test_runtime.FrontierRuntimeTests.test_reference_modes_have_distinct_recovery_behavior) ... ok
+test_unauthorized_action_is_blocked (test_runtime.FrontierRuntimeTests.test_unauthorized_action_is_blocked) ... ok
+test_verifier_partition_leaves_recovery_pending (test_runtime.FrontierRuntimeTests.test_verifier_partition_leaves_recovery_pending) ... ok
+test_all_campaigns_meet_expected_outcomes (test_simulator.CampaignTests.test_all_campaigns_meet_expected_outcomes) ... ok
+test_campaign_catalog_is_stable (test_simulator.CampaignTests.test_campaign_catalog_is_stable) ... ok
+test_reproducibility_hash_is_deterministic (test_simulator.CampaignTests.test_reproducibility_hash_is_deterministic) ... ok
+test_unknown_campaign_is_rejected (test_simulator.CampaignTests.test_unknown_campaign_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 12.821s
+
+OK

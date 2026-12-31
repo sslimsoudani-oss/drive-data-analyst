@@ -1,0 +1,21 @@
+{
+  "architecture_contract": "frontier.v1",
+  "archive": "parazoya-apex-frontier-4.0.0.zip",
+  "assurance_boundary": "Offline synthetic demonstrator; process isolation only; no hardware isolation, formal proof, certification, independent qualification, or flight readiness.",
+  "build_command": "python scripts/package_release.py",
+  "build_timestamp_basis": "SOURCE_DATE_EPOCH when supplied, otherwise source commit timestamp; no wall-clock nondeterminism",
+  "build_timestamp_utc": "2026-12-31T17:04:25+00:00",
+  "commercial_readiness": "WTP_UNVERIFIED",
+  "dependencies": [],
+  "dependency_note": "Python standard library only; run with PYTHONPATH=src; no install or network access required",
+  "interop_contract": "parazoya.frontier.interop.v1",
+  "packaging_commit": null,
+  "packaging_commit_note": "The packaging commit is created after this archive is built; inspect Git log and the pull request for its SHA.",
+  "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+  "product": "PARAZOYA APEX Frontier",
+  "provenance_schema": "parazoya.apex.frontier.build-provenance.v1",
+  "python": "3.12.16",
+  "source_commit": "525b236e85faa84ba5277294cf1b0671c3643e57",
+  "source_commit_timestamp": "2026-12-31T17:04:25Z",
+  "version": "4.0.0"
+}

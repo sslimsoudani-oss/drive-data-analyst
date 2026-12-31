@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent verifier trust decision",
+  "type": "object",
+  "required": ["type", "request_id", "allowed", "reasons", "authority_epoch", "tick", "trust_ceiling", "authority_level", "objective_status", "verifier_id", "decision_hash", "attestation", "trust_dimensions"],
+  "properties": {
+    "type": {"type": "string", "enum": ["decision"]},
+    "request_id": {"type": "string"},
+    "allowed": {"type": "boolean"},
+    "reasons": {"type": "array", "items": {"type": "string"}},
+    "authority_epoch": {"type": "integer", "minimum": 1},
+    "tick": {"type": "integer", "minimum": 0},
+    "trust_ceiling": {"type": "number", "minimum": 0, "maximum": 1},
+    "authority_level": {"type": "string", "enum": ["FULL", "RESTRICTED", "BLOCKED"]},
+    "objective_status": {"type": "string", "enum": ["VERIFIED", "BLOCKED"]},
+    "verifier_id": {"type": "string"},
+    "decision_hash": {"type": "string", "pattern": "[0-9a-f]{64}"},
+    "attestation": {"type": "string", "pattern": "[0-9a-f]{64}"},
+    "trust_dimensions": {"type": "object"}
+  }
+}

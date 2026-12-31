@@ -1,0 +1,249 @@
+{
+  "all_expected": true,
+  "archive": "/workspace/github__sslimsoudani-oss__drive-data-analyst/parazoya/apex-frontier/dist/parazoya-apex-frontier-4.0.0.zip",
+  "archive_sha256": "981b9a1350b872101dc266c2d7474d54d1a3515dbefc67dbbb8481766145af88",
+  "assurance_boundary": "Isolated extraction and offline execution only; not independent qualification, formal verification, certification, or flight readiness.",
+  "checks": {
+    "archive_unchanged": {
+      "passed": true
+    },
+    "commands": {
+      "passed": true,
+      "results": [
+        {
+          "args": [
+            "campaign-suite"
+          ],
+          "passed": true,
+          "payload": {
+            "all_expected": true,
+            "campaign_count": 17,
+            "product": "PARAZOYA APEX Frontier",
+            "version": "4.0.0"
+          },
+          "returncode": 0,
+          "stderr": ""
+        },
+        {
+          "args": [
+            "convergence-suite"
+          ],
+          "passed": true,
+          "payload": {
+            "all_expected": true,
+            "failure_variant_count": 7,
+            "product": "PARAZOYA APEX Frontier",
+            "version": "4.0.0"
+          },
+          "returncode": 0,
+          "stderr": ""
+        },
+        {
+          "args": [
+            "interop"
+          ],
+          "passed": true,
+          "payload": {
+            "all_expected": true,
+            "contracts": [
+              "apex.plan.v1",
+              "nova.observation.v1",
+              "diamond.evidence_obligation.v1",
+              "aionshield.trust_decision.v1",
+              "apex.continuity.event.v1"
+            ],
+            "envelopes": {
+              "aion_shield": {
+                "adapter": "parazoya.frontier.interop.v1",
+                "contract": "aionshield.trust_decision.v1",
+                "data": {
+                  "decision_id": "event-0000",
+                  "evidence_hash": "b6016ccf690e3ab1116b47a2e583b0ca235f605329ded76e30b760a1c2039504",
+                  "policy": "least_authority_and_independent_verification",
+                  "trust_status": "VERIFIED"
+                }
+              },
+              "apex": {
+                "adapter": "parazoya.frontier.interop.v1",
+                "contract": "apex.plan.v1",
+                "data": {
+                  "mission_id": "mock",
+                  "remaining_tasks": [
+                    "sense"
+                  ]
+                }
+              },
+              "diamond": {
+                "adapter": "parazoya.frontier.interop.v1",
+                "contract": "diamond.evidence_obligation.v1",
+                "data": {
+                  "obligation_id": "c2e85f5995dff083acf26db38c9fbb2b2c0e7ba05411f8a14e4b4a3df0e9e572",
+                  "record_hash": "0837aa62c81711512471a0835d9f8a2c13a829c8289e237e515983a565ed4343",
+                  "record_id": "d4e679a4d203341724d7387c",
+                  "recovery_required": true,
+                  "required_status": "VERIFIED",
+                  "subject": "sensor.status"
+                }
+              },
+              "genesis": {
+                "data": {
+                  "adapter": "parazoya.frontier.interop.v1",
+                  "contract": "apex.continuity.event.v1",
+                  "event": {
+                    "actor": "alpha",
+                    "authority_epoch": 1,
+                    "authority_level": "LOCAL",
+                    "data": {},
+                    "event_hash": "b6016ccf690e3ab1116b47a2e583b0ca235f605329ded76e30b760a1c2039504",
+                    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "sequence": 0,
+                    "status": "VERIFIED",
+                    "tick": 0,
+                    "type": "mock"
+                  }
+                },
+                "datacontenttype": "application/json",
+                "id": "event-0000",
+                "source": "parazoya/apex-continuity",
+                "specversion": "1.0",
+                "type": "parazoya.apex.continuity.event.v1"
+              },
+              "nova": {
+                "adapter": "parazoya.frontier.interop.v1",
+                "contract": "nova.observation.v1",
+                "data": {
+                  "mission_id": "mock",
+                  "observed_tick": 0,
+                  "subject": "sensor.status",
+                  "uncertainty": 0.05,
+                  "value": "nominal"
+                }
+              }
+            }
+          },
+          "returncode": 0,
+          "stderr": ""
+        },
+        {
+          "args": [
+            "model-check",
+            "--depth",
+            "4"
+          ],
+          "passed": true,
+          "payload": {
+            "assurance_level": "bounded model checking; not a formal proof",
+            "bounded": true,
+            "max_depth": 4,
+            "sequences_checked": 54240,
+            "states_checked": 213090,
+            "violations": []
+          },
+          "returncode": 0,
+          "stderr": ""
+        },
+        {
+          "args": [
+            "benchmark",
+            "--iterations",
+            "1"
+          ],
+          "passed": true,
+          "payload": {
+            "benchmark_schema": "parazoya.apex.frontier.benchmark.v1",
+            "environment": {
+              "cpu_count": 5,
+              "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+              "python": "3.12.16"
+            },
+            "methodology": {
+              "clock": "time.perf_counter",
+              "comparison": "reference models are separate; latency is not a safety claim",
+              "environment": "local CPU, offline, Python standard library",
+              "memory": "tracemalloc traced peak; not RSS or hardware isolation measurement",
+              "timed_runs": 1,
+              "warmup_runs": 1
+            },
+            "product_version": "4.0.0",
+            "scenarios": {
+              "false_recovery_rejection": {
+                "max_ms": 268.9982,
+                "mean_ms": 268.9982,
+                "median_ms": 268.9982,
+                "min_ms": 268.9982,
+                "samples_ms": [
+                  268.9982
+                ],
+                "traced_peak_bytes": 108552
+              },
+              "full_campaign_suite": {
+                "max_ms": 4707.0668,
+                "mean_ms": 4707.0668,
+                "median_ms": 4707.0668,
+                "min_ms": 4707.0668,
+                "samples_ms": [
+                  4707.0668
+                ],
+                "traced_peak_bytes": 547878
+              },
+              "nominal_mission": {
+                "max_ms": 331.3716,
+                "mean_ms": 331.3716,
+                "median_ms": 331.3716,
+                "min_ms": 331.3716,
+                "samples_ms": [
+                  331.3716
+                ],
+                "traced_peak_bytes": 109936
+              },
+              "verified_recovery": {
+                "max_ms": 310.8457,
+                "mean_ms": 310.8457,
+                "median_ms": 310.8457,
+                "min_ms": 310.8457,
+                "samples_ms": [
+                  310.8457
+                ],
+                "traced_peak_bytes": 108976
+              }
+            }
+          },
+          "returncode": 0,
+          "stderr": ""
+        },
+        {
+          "args": [
+            "command-center",
+            "--single",
+            "--output",
+            "/workspace/github__sslimsoudani-oss__drive-data-analyst/parazoya/apex-frontier/dist/isolated-command-center.html"
+          ],
+          "passed": true,
+          "payload": {
+            "architecture_contract": "frontier.v1",
+            "command_center": "/workspace/github__sslimsoudani-oss__drive-data-analyst/parazoya/apex-frontier/dist/isolated-command-center.html",
+            "interop_contract": "parazoya.frontier.interop.v1",
+            "simulated": true,
+            "version": "4.0.0"
+          },
+          "returncode": 0,
+          "stderr": ""
+        }
+      ]
+    },
+    "manifest": {
+      "extracted_files": 62,
+      "hash_mismatches": [],
+      "manifest_entries": 62,
+      "missing": [],
+      "passed": true,
+      "unexpected": []
+    },
+    "tests": {
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "generated_utc": "2026-12-31T17:04:32.576161+00:00",
+  "verification_schema": "parazoya.apex.frontier.isolated-verification.v1"
+}

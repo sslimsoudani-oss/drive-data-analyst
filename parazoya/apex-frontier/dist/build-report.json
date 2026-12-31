@@ -1,0 +1,9 @@
+{
+  "archive": "/workspace/github__sslimsoudani-oss__drive-data-analyst/parazoya/apex-frontier/dist/parazoya-apex-frontier-4.0.0.zip",
+  "archive_file_count": 63,
+  "archive_sha256": "981b9a1350b872101dc266c2d7474d54d1a3515dbefc67dbbb8481766145af88",
+  "manifest_entry_count": 62,
+  "packaging_commit": null,
+  "reproducibility": "Sorted entries, fixed timestamps and permissions; identical input files produce identical ZIP bytes",
+  "source_commit": "525b236e85faa84ba5277294cf1b0671c3643e57"
+}

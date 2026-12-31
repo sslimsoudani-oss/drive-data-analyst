@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frontier authority envelope",
+  "type": "object",
+  "required": ["mission_id", "agent_id", "action", "epoch", "issued_tick", "expires_tick", "max_power", "max_data", "envelope_hash"],
+  "properties": {
+    "mission_id": {"type": "string"},
+    "agent_id": {"type": "string"},
+    "action": {"type": "string", "enum": ["observe", "analyze", "transmit", "continuity", "recover"]},
+    "epoch": {"type": "integer", "minimum": 1},
+    "issued_tick": {"type": "integer", "minimum": 0},
+    "expires_tick": {"type": "integer", "minimum": 0},
+    "max_power": {"type": "number", "minimum": 0},
+    "max_data": {"type": "number", "minimum": 0},
+    "envelope_hash": {"type": "string", "pattern": "[0-9a-f]{64}"}
+  }
+}

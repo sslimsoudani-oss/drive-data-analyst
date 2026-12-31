@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Versioned PARAZOYA interoperability envelope",
+  "type": "object",
+  "required": ["contract", "adapter", "data"],
+  "properties": {
+    "contract": {"type": "string", "pattern": "[a-z0-9_]+(\\.[a-z0-9_]+){2,4}"},
+    "adapter": {"type": "string", "enum": ["parazoya.frontier.interop.v1"]},
+    "data": {"type": "object"}
+  }
+}

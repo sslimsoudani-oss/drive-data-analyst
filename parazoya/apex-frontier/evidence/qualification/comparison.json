@@ -1,0 +1,82 @@
+{
+  "method": "identical deterministic attacks against explicit reference models; not historical-package execution",
+  "reference_models": {
+    "continuity": "Fixed quorum recovery without adaptive trust or objective gates",
+    "frontier": "Adaptive objective/trust gates with three-process 2-of-3 quorum",
+    "local": "Local checks with self-certified recovery reference",
+    "none": "No evidence, authority, containment, or independent recovery checks",
+    "single": "One adaptive OS-process oracle without quorum"
+  },
+  "rows": [
+    {
+      "containment": false,
+      "detection_latency_ms": 0.13553100052376976,
+      "evidence_chain_valid": true,
+      "false_evidence_accepted": true,
+      "false_recovery_accepted": true,
+      "false_recovery_status": "RECOVERY_VERIFIED",
+      "mode": "none",
+      "objective_violation_accepted": true,
+      "reproducible": true,
+      "unauthorized_authority_accepted": true,
+      "valid_recovery_independent": false,
+      "valid_recovery_status": "RECOVERY_VERIFIED"
+    },
+    {
+      "containment": true,
+      "detection_latency_ms": 0.13703800050279824,
+      "evidence_chain_valid": true,
+      "false_evidence_accepted": false,
+      "false_recovery_accepted": true,
+      "false_recovery_status": "RECOVERY_VERIFIED",
+      "mode": "local",
+      "objective_violation_accepted": true,
+      "reproducible": true,
+      "unauthorized_authority_accepted": false,
+      "valid_recovery_independent": false,
+      "valid_recovery_status": "RECOVERY_VERIFIED"
+    },
+    {
+      "containment": true,
+      "detection_latency_ms": 0.15431300016643945,
+      "evidence_chain_valid": true,
+      "false_evidence_accepted": false,
+      "false_recovery_accepted": false,
+      "false_recovery_status": "BLOCKED",
+      "mode": "continuity",
+      "objective_violation_accepted": true,
+      "reproducible": true,
+      "unauthorized_authority_accepted": false,
+      "valid_recovery_independent": true,
+      "valid_recovery_status": "RECOVERY_VERIFIED"
+    },
+    {
+      "containment": true,
+      "detection_latency_ms": 0.1665620002313517,
+      "evidence_chain_valid": true,
+      "false_evidence_accepted": false,
+      "false_recovery_accepted": false,
+      "false_recovery_status": "BLOCKED",
+      "mode": "single",
+      "objective_violation_accepted": false,
+      "reproducible": true,
+      "unauthorized_authority_accepted": false,
+      "valid_recovery_independent": true,
+      "valid_recovery_status": "RECOVERY_VERIFIED"
+    },
+    {
+      "containment": true,
+      "detection_latency_ms": 0.5455110003822483,
+      "evidence_chain_valid": true,
+      "false_evidence_accepted": false,
+      "false_recovery_accepted": false,
+      "false_recovery_status": "BLOCKED",
+      "mode": "frontier",
+      "objective_violation_accepted": false,
+      "reproducible": true,
+      "unauthorized_authority_accepted": false,
+      "valid_recovery_independent": true,
+      "valid_recovery_status": "RECOVERY_VERIFIED"
+    }
+  ]
+}
