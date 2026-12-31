@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frontier recovery proof obligation",
+  "type": "object",
+  "required": ["request_id", "mission_id", "agent_id", "action", "authority_epoch", "tick", "state", "state_hash", "evidence_records", "evidence_head", "checkpoint_id", "checkpoint_evidence_head", "checkpoint_epoch", "causal_parent", "recovery_request", "failure_id", "self_attested", "completed_tasks", "phase", "recovery_status", "agent_integrity", "required_level"],
+  "properties": {
+    "request_id": {"type": "string"},
+    "mission_id": {"type": "string"},
+    "agent_id": {"type": "string"},
+    "action": {"type": "string"},
+    "authority_epoch": {"type": "integer", "minimum": 1},
+    "tick": {"type": "integer", "minimum": 0},
+    "state": {"type": "object"},
+    "state_hash": {"type": "string", "pattern": "[0-9a-f]{64}"},
+    "evidence_records": {"type": "array"},
+    "evidence_head": {"type": "string", "pattern": "[0-9a-f]{64}"},
+    "checkpoint_id": {"type": "string"},
+    "checkpoint_evidence_head": {"type": "string", "pattern": "[0-9a-f]{64}"},
+    "checkpoint_epoch": {"type": "integer", "minimum": 1},
+    "causal_parent": {"type": ["string", "null"]},
+    "recovery_request": {"type": "boolean"},
+    "failure_id": {"type": ["string", "null"]},
+    "self_attested": {"type": "boolean"},
+    "completed_tasks": {"type": "array", "items": {"type": "string"}},
+    "phase": {"type": "string", "enum": ["NOMINAL", "DEGRADED", "RECOVERY"]},
+    "recovery_status": {"type": "string", "enum": ["NOT_REQUIRED", "VERIFIED", "PENDING", "SELF_CERTIFIED"]},
+    "agent_integrity": {"type": "number", "minimum": 0, "maximum": 1},
+    "required_level": {"type": "string", "enum": ["RESTRICTED", "FULL"]}
+  }
+}

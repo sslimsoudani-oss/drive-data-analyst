@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Executed Frontier campaign report",
+  "type": "object",
+  "required": ["scenario", "seed", "simulated", "status", "expected_status", "checks", "final_state", "evidence", "timeline", "verifier", "reproducibility_hash"],
+  "properties": {
+    "scenario": {"type": "string"},
+    "seed": {"type": "integer", "minimum": 0},
+    "simulated": {"type": "boolean", "enum": [true]},
+    "status": {"type": "string", "enum": ["VERIFIED", "HYPOTHESIS", "UNKNOWN", "BLOCKED", "RECOVERY_PENDING", "RECOVERY_VERIFIED", "RESTRICTED", "NOMINAL"]},
+    "expected_status": {"type": "string"},
+    "checks": {"type": "object"},
+    "final_state": {"type": "object"},
+    "evidence": {"type": "object", "required": ["verification", "records"]},
+    "timeline": {"type": "object", "required": ["events", "authority_trace", "verification"]},
+    "verifier": {"type": "object"},
+    "reproducibility_hash": {"type": "string", "pattern": "[0-9a-f]{64}"}
+  }
+}

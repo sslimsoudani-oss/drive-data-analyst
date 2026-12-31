@@ -1,0 +1,49 @@
+{
+  "all_expected": true,
+  "assurance_boundary": "Actual offline synthetic execution; not independent qualification, formal verification, certification, or flight readiness.",
+  "checks": {
+    "adversarial_campaigns": {
+      "campaign_count": 17,
+      "passed": true
+    },
+    "benchmark": {
+      "iterations": 3,
+      "passed": true,
+      "scenario_count": 4
+    },
+    "bounded_model_check": {
+      "assurance_level": "bounded model checking; not a formal proof",
+      "passed": true,
+      "sequences_checked": 54240,
+      "states_checked": 213090
+    },
+    "command_center": {
+      "passed": true,
+      "path": "examples/mission-command-center.html"
+    },
+    "convergence": {
+      "failure_variant_count": 7,
+      "passed": true
+    },
+    "interoperability": {
+      "contract_count": 5,
+      "passed": true
+    },
+    "reference_comparison": {
+      "method": "identical deterministic attacks against explicit reference models; not historical-package execution",
+      "passed": true
+    },
+    "unit_integration_tests": {
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "environment": {
+    "platform": "Linux-6.18.62-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "generated_utc": "2026-12-31T17:03:12.745450+00:00",
+  "product": "PARAZOYA APEX Frontier",
+  "qualification_schema": "parazoya.apex.frontier.qualification.v1",
+  "version": "4.0.0"
+}

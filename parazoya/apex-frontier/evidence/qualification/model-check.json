@@ -1,0 +1,8 @@
+{
+  "assurance_level": "bounded model checking; not a formal proof",
+  "bounded": true,
+  "max_depth": 4,
+  "sequences_checked": 54240,
+  "states_checked": 213090,
+  "violations": []
+}
