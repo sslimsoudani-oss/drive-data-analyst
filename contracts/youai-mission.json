@@ -1,0 +1,65 @@
+{
+  "contract": "recoil.passive_mission.v1",
+  "product": "RECOIL",
+  "version": "1.0.0",
+  "mission_type": "youai_customer",
+  "registration": "passive_only_no_self_registration",
+  "tenant_scope": {
+    "required": true,
+    "fields": [
+      "tenant",
+      "task_id"
+    ]
+  },
+  "permissions": {
+    "default": "deny",
+    "required": [
+      "tenant:read",
+      "task:read",
+      "plan:create",
+      "plan:apply:approved"
+    ]
+  },
+  "capabilities": [
+    "intent_journal",
+    "rollback_plan",
+    "resume_plan",
+    "evidence_verify"
+  ],
+  "inputs": {
+    "tenant": "string",
+    "task_id": "string",
+    "mode": "rollback|resume",
+    "max_actions": "integer"
+  },
+  "outputs": {
+    "plan_id": "string",
+    "actions": "array",
+    "evidence_head": "string",
+    "status": "string"
+  },
+  "acceptance_criteria": [
+    "Customer mission remains tenant scoped",
+    "Recovery requires explicit approval",
+    "Evidence references are returned with the plan",
+    "Non-compensatable effects require human review"
+  ],
+  "evidence_references": {
+    "acceptance": "evidence/acceptance-results.json",
+    "raw": "evidence/raw/acceptance.log"
+  },
+  "failure_handling": {
+    "unauthorized": "deny",
+    "invalid_input": "exit 2",
+    "tampered_evidence": "exit 6",
+    "resource_limit": "exit 7"
+  },
+  "resource_budgets": {
+    "max_actions": 8,
+    "max_input_bytes": 4096
+  },
+  "rollback": {
+    "requires_approval": true,
+    "non_compensatable_effect": "blocked_human_review"
+  }
+}

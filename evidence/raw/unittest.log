@@ -1,0 +1,12 @@
+test_cross_tenant_access_is_denied (test_recoil.RecoilRuntimeTests.test_cross_tenant_access_is_denied) ... ok
+test_happy_path_has_complete_evidence (test_recoil.RecoilRuntimeTests.test_happy_path_has_complete_evidence) ... ok
+test_invalid_amount_is_rejected (test_recoil.RecoilRuntimeTests.test_invalid_amount_is_rejected) ... ok
+test_notification_rollback_requires_human_review (test_recoil.RecoilRuntimeTests.test_notification_rollback_requires_human_review) ... ok
+test_resume_is_idempotent (test_recoil.RecoilRuntimeTests.test_resume_is_idempotent) ... ok
+test_rollback_is_reverse_ordered_and_idempotent (test_recoil.RecoilRuntimeTests.test_rollback_is_reverse_ordered_and_idempotent) ... ok
+test_tampered_evidence_is_detected (test_recoil.RecoilRuntimeTests.test_tampered_evidence_is_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.541s
+
+OK

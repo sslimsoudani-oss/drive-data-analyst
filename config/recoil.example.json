@@ -1,0 +1,8 @@
+{
+  "database": "recoil.db",
+  "max_actions": 8,
+  "max_input_bytes": 4096,
+  "allowed_workflows": [
+    "refund_v1"
+  ]
+}

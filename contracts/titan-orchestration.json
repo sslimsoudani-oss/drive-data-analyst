@@ -1,0 +1,65 @@
+{
+  "contract": "recoil.passive_orchestration.v1",
+  "product": "RECOIL",
+  "version": "1.0.0",
+  "mission_type": "titan_orchestration",
+  "registration": "passive_only_no_self_registration",
+  "dispatch": "none_real_TITAN_dispatch_not_implemented",
+  "orchestrator": "TITAN remains sole canonical orchestrator",
+  "tenant_scope": {
+    "required": true,
+    "fields": [
+      "tenant",
+      "task_id"
+    ]
+  },
+  "permissions": {
+    "default": "deny",
+    "required": [
+      "task:read",
+      "plan:create",
+      "plan:apply:approved"
+    ]
+  },
+  "capabilities": [
+    "recovery_plan_input",
+    "recovery_plan_output",
+    "evidence_reference"
+  ],
+  "inputs": {
+    "tenant": "string",
+    "task_id": "string",
+    "mode": "rollback|resume",
+    "resource_budget": "object"
+  },
+  "outputs": {
+    "plan_id": "string",
+    "actions": "array",
+    "acceptance_criteria": "array",
+    "evidence_references": "object"
+  },
+  "acceptance_criteria": [
+    "TITAN must explicitly invoke the passive contract",
+    "Tenant and permission checks remain mandatory",
+    "Recovery remains approval gated",
+    "Failure and rollback semantics are preserved"
+  ],
+  "evidence_references": {
+    "acceptance": "evidence/acceptance-results.json",
+    "raw": "evidence/raw/acceptance.log"
+  },
+  "failure_handling": {
+    "denied": "fail_closed",
+    "interrupted": "exit 70",
+    "tampered": "exit 6",
+    "resource_limit": "exit 7"
+  },
+  "resource_budgets": {
+    "max_actions": 8,
+    "max_input_bytes": 4096
+  },
+  "rollback": {
+    "requires_approval": true,
+    "non_compensatable_effect": "blocked_human_review"
+  }
+}
