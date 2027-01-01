@@ -1,0 +1,18 @@
+PASS successful_end_to_end
+PASS invalid_input
+PASS missing_dependency
+PASS unauthorized_action
+PASS prompt_injection
+PASS tampered_evidence
+PASS duplicate_task
+PASS interrupted_execution
+PASS restart_recovery
+PASS cross_tenant_access
+PASS resource_limit
+PASS regression
+PASS non_compensatable_notification_rollback_blocked
+PASS stale_plan_after_tamper
+PASS duplicate_recovery_idempotent
+PASS config_resource_limit
+PASS invalid_plan
+Acceptance: 17 passed, 0 failed

@@ -1,0 +1,50 @@
+{
+  "baseline_comparator": "manual SQL rollback runbook in recoil/baseline.py",
+  "evidence_label": "FAIT_VERIFIE for local measurements; competitive superiority UNVERIFIED",
+  "functional_scenario_pass": {
+    "duplicate_recovery_idempotent": {
+      "RECOIL": 1,
+      "baseline": 0
+    },
+    "evidence_chain_valid": {
+      "RECOIL": 1,
+      "baseline": 0
+    },
+    "happy_path_correct": {
+      "RECOIL": 1,
+      "baseline": 1
+    },
+    "interrupted_rollback_correct": {
+      "RECOIL": 1,
+      "baseline": 1
+    },
+    "tamper_detected": {
+      "RECOIL": 1,
+      "baseline": 0
+    }
+  },
+  "human_review_effort": {
+    "RECOIL": "one explicit --approve flag per plan; manual cognitive effort not measured",
+    "baseline": "manual SQL runbook; cognitive effort not measured",
+    "label": "NON_TESTE"
+  },
+  "raw_log": "evidence/raw/measurements.log",
+  "recovery_latency_cpu_memory": {
+    "RECOIL": {
+      "max_peak_rss_kib": 20232,
+      "mean_cpu_seconds": 0.06177819999999999,
+      "mean_elapsed_seconds": 0.11773164339999767
+    },
+    "baseline": {
+      "max_peak_rss_kib": 20128,
+      "mean_cpu_seconds": 0.063494,
+      "mean_elapsed_seconds": 0.10083256059997439
+    },
+    "deltas": {
+      "cpu_seconds_RECOIL_minus_baseline": -0.0017158000000000034,
+      "elapsed_seconds_RECOIL_minus_baseline": 0.01689908280002328,
+      "peak_rss_kib_RECOIL_minus_baseline": 104
+    }
+  },
+  "repetitions": 5
+}

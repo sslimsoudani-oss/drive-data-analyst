@@ -1,0 +1,57 @@
+{
+  "contract": "recoil.passive_agent.v1",
+  "product": "RECOIL",
+  "version": "1.0.0",
+  "mission_type": "specialist_agent",
+  "registration": "passive_only_no_self_registration",
+  "tenant_scope": {
+    "required": true,
+    "fields": [
+      "tenant",
+      "task_id"
+    ]
+  },
+  "permissions": {
+    "default": "deny",
+    "required": [
+      "task:read",
+      "plan:create",
+      "plan:apply:approved"
+    ]
+  },
+  "capabilities": [
+    "read_intent_journal",
+    "compile_recovery_plan",
+    "verify_evidence"
+  ],
+  "inputs": {
+    "tenant": "string",
+    "task_id": "string",
+    "mode": "rollback|resume"
+  },
+  "outputs": {
+    "plan": "object",
+    "evidence_head": "string",
+    "blocked": "boolean"
+  },
+  "acceptance_criteria": [
+    "Specialist cannot exceed tenant scope",
+    "Plan actions use stable idempotency keys",
+    "Blocked plans cannot be applied automatically"
+  ],
+  "evidence_references": {
+    "acceptance": "evidence/acceptance-results.json"
+  },
+  "failure_handling": {
+    "unknown_task": "deny",
+    "invalid_plan": "fail_closed",
+    "tampered_evidence": "fail_closed"
+  },
+  "resource_budgets": {
+    "max_actions": 8
+  },
+  "rollback": {
+    "requires_approval": true,
+    "non_compensatable_effect": "blocked_human_review"
+  }
+}
